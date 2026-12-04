@@ -729,6 +729,7 @@ input[type=text]:focus,input[type=tel]:focus{outline:none;border-color:var(--gol
 
     var name = clean($('#name').value);
     var data = new URLSearchParams();
+    data.append('type', 'sym');   /* 시트 스크립트가 이 신청서를 알아보는 표시 (없으면 기존 방식으로 처리됨) */
     data.append('chapter', C.chapterKey);
     data.append('name', name);
     data.append('phone', normalizePhone($('#phone').value));
