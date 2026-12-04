@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ============ 챕터 설정 구역: 이 안만 고치면 됩니다 ============
+  1) 카톡 미리보기·탭 제목: 카톡은 자바스크립트를 읽지 못해서, 아래 태그에 챕터명과 주소를 직접 적습니다.
+  2) CONFIG: 화면에 나오는 값. 비워 두면 "확정되는 대로 안내드립니다"로 나옵니다.
+  ※ 일시·장소·참가비·식순·조찬 날짜는 세 챕터 공통 값입니다.
+     sym-pioneer, sym-giants, sym-ocean 세 파일에 같은 값을 넣습니다.
+============================================================== -->
+<title>부산 비즈니스 심포지엄 참가 신청 · BNI 파이오니어</title>
+<meta name="description" content="AI 활용 · 성장 사례 · 원하는 업종과의 연결 | BNI 파이오니어 챕터 초대">
+<link rel="canonical" href="https://bizhome.bizmy.net/sym-pioneer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="부산 비즈니스 심포지엄">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://bizhome.bizmy.net/sym-pioneer/">
+<meta property="og:title" content="부산 비즈니스 심포지엄에 초대합니다">
+<meta property="og:description" content="AI 활용 · 성장 사례 · 원하는 업종과의 연결 | BNI 파이오니어 챕터 초대">
+<meta property="og:image" content="https://bizhome.bizmy.net/sym-pioneer/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+const CONFIG = {
+  /* ---- 챕터마다 다른 값 ---- */
+  chapter:    '파이오니어',        // 화면에 쓰는 챕터명
+  chapterKey: '파이오니어',        // 응답 시트 '챕터' 열에 기록되는 값
+  account: { bank: '', number: '', holder: '' },   // 입금 계좌 (정해지기 전에는 비워 둡니다)
+  contact: { name: '', phone: '' },                // 문의 담당자 이름·전화 (정해지기 전에는 비워 둡니다)
+
+  /* ---- 세 챕터 공통 값 ---- */
+  event: {
+    date:     '',    // 일시.  예) '0000년 0월 0일(요일) 오전 0시 ~ 0시'
+    place:    '',    // 장소 이름.  예) '행사장 이름'
+    address:  '',    // 주소 (네이버 지도 연결에 씁니다).  예) '부산시 ○○구 ○○로 00'
+    fee:      '',    // 참가비.  예) '0만원'
+    program:  [],    // 식순.  예) [{ time: '00:00', title: '순서 이름', speaker: '연사 이름' }]
+    followUp: ''     // 챕터 조찬 방문 날짜.  예) '0월 0일(요일), 0월 0일(요일)'
+  },
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbzORNKur72TZA9o1aB0KIasdctqDzERniL_s93YoNBoy85xwr7wKESrHoegmxR8Mk38/exec'
+};
+</script>
+<!-- ============ 설정 구역 끝 ============ -->
+<meta name="theme-color" content="#1c2330">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Cpath d='M9 21 16 10l7 11' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3Ccircle cx='9' cy='21' r='3' fill='%23fff'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='21' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="Paperlogy-7Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Paperlogy-4Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="hero.webp" as="image" fetchpriority="high">
+<style>
+@font-face{font-family:'Paperlogy';src:url('Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('Paperlogy-7Bold.woff2') format('woff2');font-weight:700 900;font-display:swap;}
+
+:root{
+  /* 비즈홈 변수 구조 유지. 이 행사 페이지는 BNI 레드를 주색(--gold 자리)으로 씁니다. */
+  --gold:#c8102e;
+  --gold-soft:#ff8a9b;
+  --dark:#1c2330;
+  --dark2:#141a26;
+  --gray:#9aa3b5;
+  --light:#f6f5f2;
+  --ink:#1c2330;
+  --muted:#586174;
+  --line:#d6dae3;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+[hidden]{display:none!important;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
+html,body{background:#0f141d;}
+body{font-family:'Paperlogy','Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:#fff;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;}
+.card{max-width:430px;margin:0 auto;background:var(--dark);position:relative;overflow-x:hidden;}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+:focus-visible{outline:3px solid var(--gold-soft);outline-offset:2px;}
+.sec-light :focus-visible{outline-color:var(--gold);}
+
+/* ===== 아이콘 (이모지 금지: 스프라이트 #i-* 라인 아이콘) ===== */
+.ico{width:1.2em;height:1.2em;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-0.22em;}
+.ico-chip{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:44px;height:44px;border-radius:12px;background:rgba(200,16,46,.18);border:1px solid rgba(255,138,155,.42);color:var(--gold-soft);}
+.ico-chip .ico{width:21px;height:21px;}
+
+/* ===== 버튼 ===== */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:14px 16px;border-radius:12px;font-size:15px;font-weight:900;cursor:pointer;font-family:inherit;text-decoration:none;border:none;line-height:1.3;}
+.btn-main{background:var(--gold);color:#fff;}
+.btn-main:active{filter:brightness(.9);}
+.btn-line{background:#fff;color:var(--ink);border:1.5px solid rgba(28,35,48,.2);}
+.btn:disabled{opacity:.55;cursor:not-allowed;}
+
+/* ===== 히어로 ===== */
+.hero{position:relative;min-height:660px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--dark);}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right top;}
+.hero-grad{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,26,38,0) 0%,rgba(28,35,48,.25) 38%,rgba(28,35,48,.93) 80%,var(--dark) 100%);}
+.hero-txt{position:relative;z-index:2;padding:110px 24px 40px;}
+.hero-label{font-size:11px;letter-spacing:.24em;color:var(--gold-soft);font-weight:700;margin-bottom:14px;}
+.hero-invite{font-size:15px;color:rgba(255,255,255,.88);margin-bottom:6px;}
+.hero-title{font-size:38px;font-weight:900;line-height:1.16;letter-spacing:-.01em;text-shadow:0 2px 16px rgba(0,0,0,.45);}
+.hero-line{font-size:14.5px;color:rgba(255,255,255,.86);margin-top:14px;}
+.hero-meta{display:grid;gap:10px;margin:22px 0 26px;}
+.hero-meta>div{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.55;}
+.hero-meta dt{color:var(--gold-soft);padding-top:1px;}
+.hero-meta dd{min-width:0;overflow-wrap:anywhere;}
+.hero-meta .pending{color:rgba(255,255,255,.62);}
+@media (prefers-reduced-motion:no-preference){
+  .hero-bg{animation:heroIn 2.2s cubic-bezier(.2,.7,.2,1) both;}
+  .hero-txt>*{animation:heroRise .9s cubic-bezier(.2,.7,.2,1) both;}
+  .hero-label{animation-delay:.5s;}
+  .hero-invite{animation-delay:.62s;}
+  .hero-title{animation-delay:.76s;}
+  .hero-line{animation-delay:.9s;}
+  .hero-meta{animation-delay:1s;}
+  .hero-txt .btn{animation-delay:1.1s;}
+}
+@keyframes heroIn{from{opacity:0;transform:scale(1.07);filter:blur(8px);}to{opacity:1;transform:none;filter:none;}}
+@keyframes heroRise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+
+/* ===== 섹션 공통 ===== */
+.sec{padding:50px 24px;}
+.sec-dark{background:var(--dark);}
+.sec-dark2{background:var(--dark2);}
+.sec-light{background:var(--light);color:var(--ink);}
+.sec-label{font-size:10.5px;letter-spacing:.24em;color:var(--gold-soft);font-weight:700;margin-bottom:8px;}
+.sec-light .sec-label{color:var(--gold);}
+.sec-title{font-size:23px;font-weight:900;line-height:1.3;margin-bottom:22px;}
+.soft{font-size:14.5px;line-height:1.85;color:rgba(255,255,255,.74);}
+
+/* ===== WHY YOU ===== */
+.lead{font-size:19px;font-weight:800;line-height:1.55;margin-bottom:18px;}
+.lead b{color:var(--gold-soft);font-weight:900;}
+.copy-p{font-size:14.5px;line-height:1.9;color:rgba(255,255,255,.86);margin-bottom:14px;}
+.copy-p:last-child{margin-bottom:0;}
+
+/* ===== TAKEAWAYS ===== */
+.gain-list{list-style:none;display:grid;gap:14px;}
+.gain{display:flex;gap:16px;align-items:flex-start;padding:20px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);}
+.gain h3{font-size:17px;font-weight:900;line-height:1.35;margin-bottom:5px;}
+.gain p{font-size:14px;line-height:1.75;color:rgba(255,255,255,.82);}
+
+/* ===== PROGRAM ===== */
+.timeline{list-style:none;border-left:2px solid rgba(255,138,155,.35);margin-left:6px;}
+.timeline li{position:relative;padding:0 0 22px 20px;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{content:'';position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px var(--dark2);}
+.t-time{font-size:12px;color:var(--gold-soft);font-weight:800;letter-spacing:.06em;}
+.t-title{font-size:16px;font-weight:900;line-height:1.45;}
+.t-speaker{font-size:13px;color:var(--gray);margin-top:2px;}
+
+/* ===== INFO ===== */
+.info{border-top:1px solid rgba(255,255,255,.14);}
+.info-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);}
+.info-row dt{flex:0 0 74px;color:var(--gold-soft);font-weight:800;font-size:13.5px;padding-top:1px;}
+.info-row dd{flex:1;min-width:0;font-size:15px;line-height:1.7;overflow-wrap:anywhere;}
+.info-row .pending{color:rgba(255,255,255,.62);}
+.acct{display:grid;gap:8px;}
+.acct-meta{font-size:13px;color:var(--gray);}
+.acct-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.acct-no{font-size:18px;font-weight:900;letter-spacing:.02em;overflow-wrap:anywhere;}
+.acct-note{font-size:13px;color:var(--gray);margin-top:2px;}
+.copy{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);}
+.copy.ok{background:rgba(255,255,255,.22);}
+.sec-light .copy,.done .copy{background:#fff;color:var(--ink);border-color:var(--line);}
+
+/* ===== APPLY (밝은 구간 시작) ===== */
+.apply-intro{font-size:14.5px;color:var(--muted);margin:-8px 0 22px;}
+.apply-intro b{color:var(--gold);}
+.field{margin-bottom:20px;}
+.field>label:not(.check),.field>legend{display:block;font-size:14px;font-weight:800;color:var(--ink);margin-bottom:7px;padding:0;}
+fieldset.field{border:0;min-width:0;}
+.req{color:var(--gold);margin-left:2px;}
+.opt{color:var(--muted);font-weight:400;font-size:12.5px;margin-left:4px;}
+.hint{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.6;}
+input[type=text],input[type=tel]{width:100%;min-width:0;font-size:16px;font-family:inherit;color:var(--ink);padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;-webkit-appearance:none;appearance:none;}
+input[type=text]::placeholder,input[type=tel]::placeholder{color:#6f7686;opacity:1;}
+input[type=text]:focus,input[type=tel]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,16,46,.16);}
+.field.invalid input[type=text],.field.invalid input[type=tel]{border-color:var(--gold);}
+.wanted-grid{display:grid;gap:8px;}
+.err{font-size:13px;font-weight:700;color:var(--gold);margin-top:7px;line-height:1.5;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{position:relative;display:inline-block;}
+.chip input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer;}
+.chip span{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:22px;background:#fff;font-size:14px;font-weight:700;color:var(--ink);}
+.chip .ck{display:none;width:1em;height:1em;}
+.chip input:checked+span{background:var(--gold);border-color:var(--gold);color:#fff;}
+.chip input:checked+span .ck{display:inline-block;}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px;}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.6;color:var(--ink);cursor:pointer;}
+.check input{flex:0 0 auto;width:22px;height:22px;margin-top:1px;accent-color:var(--gold);cursor:pointer;}
+.check em{font-style:normal;color:var(--muted);font-size:12.5px;}
+.consent{margin:6px 0 22px;padding:16px 14px;background:#fff;border:1px solid var(--line);border-radius:12px;}
+.consent details{margin-top:10px;}
+.consent summary{list-style:none;cursor:pointer;font-size:13.5px;font-weight:800;color:var(--muted);padding:6px 0;}
+.consent summary::-webkit-details-marker{display:none;}
+.consent summary::after{content:'';display:inline-block;width:7px;height:7px;margin-left:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s;}
+.consent details[open] summary::after{transform:translateY(1px) rotate(-135deg);}
+.consent-body{font-size:12.5px;line-height:1.75;color:#3d4556;margin-top:8px;}
+.consent-body h4{font-size:13px;font-weight:900;color:var(--ink);margin:12px 0 4px;}
+.consent-body h4:first-child{margin-top:0;}
+.consent-body ol{padding-left:1.25em;margin:6px 0 0;}
+.consent-body li{margin-bottom:5px;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+.fail{margin-top:16px;padding:16px;border-radius:12px;background:#fff;border:1.5px solid var(--gold);}
+.fail p{font-size:14px;font-weight:700;line-height:1.7;color:var(--ink);margin-bottom:12px;}
+.fail p:last-child{margin-bottom:0;}
+.fail-no{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:8px;}
+.done{text-align:center;padding:8px 0 4px;color:var(--ink);}
+.done-ico{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;background:var(--gold);color:#fff;margin-bottom:16px;}
+.done-ico .ico{width:28px;height:28px;stroke-width:2.2;}
+.done h3{font-size:22px;font-weight:900;margin-bottom:10px;}
+.done p{font-size:15px;line-height:1.8;color:#2f3748;}
+.done-pay{margin-top:22px;padding:18px 16px;background:#fff;border:1px solid var(--line);border-radius:14px;text-align:left;}
+.done-pay p{font-size:14px;margin-bottom:12px;}
+.done .acct-meta{color:var(--muted);}
+.done .acct-no{color:var(--ink);}
+.noscript{margin-top:12px;font-size:14px;font-weight:700;color:var(--gold);}
+
+/* ===== AFTER / CONTACT (밝은 구간 계속) ===== */
+.after-card{display:flex;gap:16px;align-items:flex-start;padding:20px 18px;border-radius:16px;background:#fff;border:1px solid var(--line);}
+.after-card .ico-chip{background:rgba(200,16,46,.08);border-color:rgba(200,16,46,.3);color:var(--gold);}
+.after-card p{font-size:14.5px;line-height:1.85;color:#2f3748;}
+.after-card p+p{margin-top:10px;}
+.after-date{font-weight:800;color:var(--ink);}
+.after-note{font-size:13.5px!important;color:var(--muted)!important;}
+.contact-lead{font-size:15px;color:#2f3748;margin:-8px 0 18px;}
+.call-no{display:block;text-align:center;font-size:14px;color:var(--muted);margin-top:8px;}
+.addr{display:flex;gap:12px;align-items:flex-start;margin-top:20px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px;}
+.addr .ico{color:var(--gold);width:1.4em;height:1.4em;margin-top:2px;}
+.addr-body{flex:1;min-width:0;font-size:14.5px;line-height:1.65;color:var(--ink);overflow-wrap:anywhere;}
+.addr-name{font-weight:800;}
+.addr a{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:800;color:var(--gold);text-decoration:none;}
+.foot{background:var(--light);color:var(--muted);text-align:center;font-size:12.5px;padding:30px 24px calc(100px + env(safe-area-inset-bottom));border-top:1px solid var(--line);}
+
+/* ===== 하단 고정 버튼 ===== */
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(20,26,38,.97) 72%,rgba(20,26,38,0));transform:translateY(115%);visibility:hidden;transition:transform .3s ease,visibility 0s linear .3s;}
+.cta.show{transform:none;visibility:visible;transition:transform .3s ease;}
+.cta .btn{max-width:398px;box-shadow:0 6px 20px rgba(0,0,0,.35);}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/> <circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 21v-6"/> <path d="M12 21V3"/> <path d="M19 21V9"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/> <path d="m21 3 1 11h-2"/> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/> <path d="M3 4h8"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/> <path d="M16 3.128a4 4 0 0 1 0 7.744"/> <path d="M22 21v-2a4 4 0 0 0-3-3.87"/> <circle cx="9" cy="7" r="4"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+</svg>
+
+<div class="card">
+
+  <header class="hero">
+    <img class="hero-bg" src="hero.webp" alt="" width="980" height="1400" fetchpriority="high">
+    <div class="hero-grad"></div>
+    <div class="hero-txt">
+      <div class="hero-label">BNI BUSAN · INVITATION</div>
+      <p class="hero-invite">BNI <span data-chapter></span> 챕터가 대표님을 초대합니다</p>
+      <h1 class="hero-title">부산 비즈니스<br>심포지엄</h1>
+      <p class="hero-line">AI 활용 · 성장 사례 · 원하는 업종과의 연결</p>
+      <dl class="hero-meta">
+        <div><dt><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr">일시</span></dt><dd id="h-date"></dd></div>
+        <div><dt><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">장소</span></dt><dd id="h-place"></dd></div>
+      </dl>
+      <a class="btn btn-main" id="hero-cta" href="#apply">참가 신청하기 <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="sec sec-dark2" id="why" aria-labelledby="why-t">
+      <div class="sec-label">WHY YOU</div>
+      <h2 class="sec-title" id="why-t">대표님을 초대한 이유</h2>
+      <p class="lead">좋은 거래는 대부분 <b>믿을 만한 사람의 소개</b>에서 시작됩니다.</p>
+      <p class="copy-p">부산의 BNI 멤버들은 매주 조찬 모임에서 서로에게 고객을 소개하며 사업을 키우고 있습니다. 광고보다 신뢰로, 혼자보다 함께 성장하는 방식입니다.</p>
+      <p class="copy-p">이 방식이 부산의 비즈니스 문화를 바꾸고 있습니다. 그 현장을 직접 보시고, 함께할 만한 대표님들을 만나 보시도록 이 자리에 모십니다.</p>
+    </section>
+
+    <section class="sec sec-dark" id="gain" aria-labelledby="gain-t">
+      <div class="sec-label">TAKEAWAYS</div>
+      <h2 class="sec-title" id="gain-t">이 자리에서 가져가실 세 가지</h2>
+      <ul class="gain-list">
+        <li class="gain">
+          <span class="ico-chip"><svg class="ico" aria-hidden="true"><use href="#i-zap"/></svg></span>
+          <div><h3>AI 활용</h3><p>업무와 영업에 AI를 쓰는 실제 방법을 나눕니다.</p></div>
+        </li>
+        <li class="gain">
+          <span class="ico-chip"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <div><h3>성장 사례</h3><p>소개로 사업을 키운 부산 대표들의 이야기를 직접 듣습니다.</p></div>
+        </li>
+        <li class="gain">
+          <span class="ico-chip"><svg class="ico" aria-hidden="true"><use href="#i-handshake"/></svg></span>
+          <div><h3>원하는 업종과의 연결</h3><p>만나고 싶은 업종을 신청서에 적어 주시면, 행사 당일 그 분야 대표님과 이야기 나누실 수 있게 미리 연결을 준비합니다.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec sec-dark2" id="program" aria-labelledby="program-t">
+      <div class="sec-label">PROGRAM</div>
+      <h2 class="sec-title" id="program-t">프로그램</h2>
+      <p class="soft" id="program-empty">연사와 식순은 확정되는 대로 이 페이지에 안내합니다.</p>
+      <ol class="timeline" id="program-list" hidden></ol>
+    </section>
+
+    <section class="sec sec-dark" id="info" aria-labelledby="info-t">
+      <div class="sec-label">INFO</div>
+      <h2 class="sec-title" id="info-t">참가 안내</h2>
+      <p class="soft" id="info-empty" style="margin-bottom:18px">참가비와 입금 계좌는 확정되는 대로 안내드립니다.</p>
+      <dl class="info">
+        <div class="info-row" id="row-fee" hidden><dt>참가비</dt><dd id="fee"></dd></div>
+        <div class="info-row" id="row-acct" hidden>
+          <dt>입금 계좌</dt>
+          <dd><div id="acct-slot"></div><p class="acct-note" id="acct-note" hidden>신청하신 이름으로 입금해 주세요.</p></dd>
+        </div>
+        <div class="info-row"><dt>식사</dt><dd>식사는 제공되지 않습니다.</dd></div>
+      </dl>
+    </section>
+
+    <section class="sec sec-light" id="apply" aria-labelledby="apply-t">
+      <div class="sec-label">APPLY</div>
+      <h2 class="sec-title" id="apply-t">참가 신청</h2>
+      <p class="apply-intro">1분이면 됩니다. <b>*</b> 표시만 채우셔도 신청됩니다.</p>
+
+      <form id="f" novalidate autocomplete="on">
+        <div class="field" id="g-name">
+          <label for="name">이름 <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" required aria-required="true" autocomplete="name" enterkeyhint="next" maxlength="30" placeholder="홍길동">
+          <p class="err" id="e-name" role="alert" hidden></p>
+        </div>
+
+        <div class="field" id="g-phone">
+          <label for="phone">연락처 <span class="req" aria-hidden="true">*</span></label>
+          <input type="tel" id="phone" name="phone" required aria-required="true" autocomplete="tel" inputmode="tel" enterkeyhint="next" maxlength="20" placeholder="010-1234-5678" aria-describedby="h-phone">
+          <p class="hint" id="h-phone">참석 확인 전화를 드릴 번호입니다.</p>
+          <p class="err" id="e-phone" role="alert" hidden></p>
+        </div>
+
+        <div class="field" id="g-company">
+          <label for="company">회사명 <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="company" name="company" required aria-required="true" autocomplete="organization" enterkeyhint="next" maxlength="60" placeholder="회사 또는 상호">
+          <p class="err" id="e-company" role="alert" hidden></p>
+        </div>
+
+        <div class="field" id="g-industry">
+          <label for="industry">주력 사업·서비스 <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="industry" name="industry" required aria-required="true" autocomplete="off" enterkeyhint="next" maxlength="60" placeholder="예) 상가 인테리어 시공, 법인 세무 기장">
+          <p class="err" id="e-industry" role="alert" hidden></p>
+        </div>
+
+        <div class="field" id="g-years">
+          <label for="years">업력 <span class="opt">(선택)</span></label>
+          <input type="text" id="years" name="years" autocomplete="off" enterkeyhint="next" maxlength="20" placeholder="예) 8년">
+        </div>
+
+        <div class="field" id="g-inviter">
+          <label for="inviter">초대해 주신 분 <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="inviter" name="inviter" required aria-required="true" autocomplete="off" enterkeyhint="next" maxlength="30" placeholder="초대한 BNI 멤버 성함">
+          <p class="err" id="e-inviter" role="alert" hidden></p>
+        </div>
+
+        <fieldset class="field" id="g-wanted" aria-describedby="h-wanted">
+          <legend>소개받고 싶은 업종 <span class="req" aria-hidden="true">*</span> <span class="opt">(1개 이상)</span></legend>
+          <div class="wanted-grid">
+            <input type="text" id="wanted1" name="wanted1" autocomplete="off" enterkeyhint="next" maxlength="40" placeholder="예) 세무사" aria-label="소개받고 싶은 업종 1">
+            <input type="text" id="wanted2" name="wanted2" autocomplete="off" enterkeyhint="next" maxlength="40" placeholder="예) 마케팅 대행" aria-label="소개받고 싶은 업종 2">
+            <input type="text" id="wanted3" name="wanted3" autocomplete="off" enterkeyhint="next" maxlength="40" placeholder="예) 건축 설계" aria-label="소개받고 싶은 업종 3">
+          </div>
+          <p class="hint" id="h-wanted">적어 주신 업종의 대표님과 행사 당일 연결을 준비합니다.</p>
+          <p class="err" id="e-wanted" role="alert" hidden></p>
+        </fieldset>
+
+        <fieldset class="field" id="g-goals">
+          <legend>2027년 목표 <span class="opt">(선택, 여러 개 고르셔도 됩니다)</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="goals" value="매출 성장"><span><svg class="ico ck" aria-hidden="true"><use href="#i-check"/></svg>매출 성장</span></label>
+            <label class="chip"><input type="checkbox" name="goals" value="비용 절감"><span><svg class="ico ck" aria-hidden="true"><use href="#i-check"/></svg>비용 절감</span></label>
+            <label class="chip"><input type="checkbox" name="goals" value="직원 역량 강화"><span><svg class="ico ck" aria-hidden="true"><use href="#i-check"/></svg>직원 역량 강화</span></label>
+            <label class="chip"><input type="checkbox" name="goals" value="기타"><span><svg class="ico ck" aria-hidden="true"><use href="#i-check"/></svg>기타</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="g-goalline">
+          <label for="goalLine">해결하고 싶은 것 한 줄 <span class="opt">(선택)</span></label>
+          <input type="text" id="goalLine" name="goalLine" autocomplete="off" enterkeyhint="done" maxlength="120" placeholder="예) 부산·경남 신규 거래처 확보">
+        </div>
+
+        <div class="field" id="g-breakfast">
+          <label class="check"><input type="checkbox" id="breakfast" name="breakfast" value="희망"><span>행사 후 BNI <span data-chapter></span> 챕터 조찬 모임 방문 안내를 받겠습니다. <em>(선택)</em></span></label>
+        </div>
+
+        <div class="consent" id="g-agree">
+          <label class="check"><input type="checkbox" id="agree" name="agree" aria-required="true"><span>개인정보 수집·이용에 동의합니다. <em>(필수)</em></span></label>
+          <details>
+            <summary>내용 보기</summary>
+            <div class="consent-body">
+              <h4>개인정보 수집·이용 동의 (필수)</h4>
+              <p>부산 BNI 심포지엄 운영위원회는 참가 신청을 받기 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+              <ol>
+                <li><b>수집 항목</b> 이름, 연락처, 회사명, 주력 사업·서비스, 초대자, 소개받고 싶은 업종 (선택 입력: 업력, 2027년 목표, 해결하고 싶은 것)</li>
+                <li><b>이용 목적</b> 참석 확인 연락, 명찰 제작, 현장 체크인, 참가자 간 비즈니스 연결(사전 매칭)</li>
+                <li><b>전달</b> 사전 매칭을 위해 운영위원회의 매칭 담당팀(비즈니스 커넥션팀)에 전달됩니다. 그 밖의 곳에는 제공하지 않습니다.</li>
+                <li><b>보유 기간</b> 행사 종료 후 6개월까지 보관한 뒤 파기합니다. 그 전이라도 삭제를 원하시면 문의 번호로 요청해 주세요.</li>
+                <li><b>동의 거부</b> 동의를 거부하실 수 있습니다. 다만 동의하지 않으시면 참가 신청이 접수되지 않습니다.</li>
+              </ol>
+              <h4>조찬 모임 방문 안내 (선택)</h4>
+              <p>체크하신 분께만, 행사 후 BNI <span data-chapter></span> 챕터 담당자가 조찬 모임 방문 일정을 전화·문자로 안내드립니다. 이 안내에는 이름·연락처·회사명·주력 사업만 쓰입니다. 체크하지 않으셔도 참가 신청에는 아무 영향이 없습니다.</p>
+            </div>
+          </details>
+          <p class="err" id="e-agree" role="alert" hidden></p>
+        </div>
+
+        <div class="hp" aria-hidden="true"><label>홈페이지<input type="text" id="homepage" name="homepage" tabindex="-1" autocomplete="off"></label></div>
+
+        <button type="submit" class="btn btn-main" id="btn"><span id="btn-txt">참가 신청하기</span></button>
+
+        <div class="fail" id="fail" role="alert" hidden>
+          <p id="fail-msg"></p>
+          <div id="fail-call" hidden>
+            <a class="btn btn-line" id="fail-tel" href="#"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span id="fail-tel-txt">전화하기</span></a>
+            <span class="fail-no" id="fail-no"></span>
+          </div>
+        </div>
+        <noscript><p class="noscript">신청 폼을 사용하려면 자바스크립트를 켜 주세요.</p></noscript>
+      </form>
+
+      <div class="done" id="done" tabindex="-1" hidden>
+        <span class="done-ico"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <h3>신청이 접수되었습니다</h3>
+        <p id="done-msg"></p>
+        <div class="done-pay" id="done-pay" hidden>
+          <p id="done-pay-msg"></p>
+          <div id="done-acct-slot"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-light" id="after" aria-labelledby="after-t" style="padding-top:8px">
+      <div class="sec-label">AFTER</div>
+      <h2 class="sec-title" id="after-t">행사 후에도 연결은 이어집니다</h2>
+      <div class="after-card">
+        <span class="ico-chip"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
+        <div>
+          <p>행사 다음 주와 2월 초, BNI <span data-chapter></span> 챕터 조찬 모임에 방문하실 수 있습니다. 멤버들이 실제로 서로를 어떻게 소개하는지 직접 보실 수 있는 자리입니다.</p>
+          <p class="after-date" id="after-date"></p>
+          <p class="after-note">신청서에서 '조찬 모임 방문 안내'를 고르시면 따로 알려 드립니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-light" id="contact" aria-labelledby="contact-t" style="padding-top:8px">
+      <div class="sec-label">CONTACT</div>
+      <h2 class="sec-title" id="contact-t">문의</h2>
+      <p class="contact-lead">궁금한 점은 편하게 전화 주세요.</p>
+      <p class="soft" id="contact-empty" style="color:var(--muted)" hidden>문의 전화번호와 행사장 주소는 확정되는 대로 안내드립니다.</p>
+      <div id="call-wrap" hidden>
+        <a class="btn btn-main" id="call" href="#"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span id="call-txt">전화하기</span></a>
+        <span class="call-no" id="call-no"></span>
+      </div>
+      <div class="addr" id="addr-wrap" hidden>
+        <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
+        <div class="addr-body">
+          <div class="addr-name" id="addr-name"></div>
+          <div id="addr-text"></div>
+          <a id="map" href="#" target="_blank" rel="noopener">지도 ›</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">BNI <span data-chapter></span> 챕터 · 부산 비즈니스 심포지엄</footer>
+</div>
+
+<div class="cta" id="cta"><a class="btn btn-main" href="#apply">참가 신청하기</a></div>
+
+<template id="tpl-acct">
+  <div class="acct">
+    <div class="acct-meta"></div>
+    <div class="acct-row">
+      <strong class="acct-no"></strong>
+      <button type="button" class="copy"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>계좌 복사</span></button>
+    </div>
+  </div>
+</template>
+
+<script>
+(function () {
+  'use strict';
+  var C = CONFIG, E = C.event || {}, A = C.account || {}, K = C.contact || {};
+  var PENDING = '확정되는 대로 안내드립니다';
+  var TIMEOUT_MS = 20000;
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function clean(s) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim(); }
+  function reduced() { return window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; }
+
+  /* 목적격 조사: 참가비 3만원을 / 무료를 */
+  function eulReul(w) {
+    var c = w.charAt(w.length - 1), code = c.charCodeAt(0);
+    if (code >= 0xAC00 && code <= 0xD7A3) return ((code - 0xAC00) % 28) ? '을' : '를';
+    if (/[0-9]/.test(c)) return '013678'.indexOf(c) > -1 ? '을' : '를';
+    return '를';
+  }
+
+  /* 연락처: 숫자만 뽑아 010-1234-5678 형태로. 형식이 안 맞으면 빈 문자열 */
+  function normalizePhone(raw) {
+    var d = String(raw || '').replace(/\D/g, '');
+    if (d.indexOf('82') === 0 && d.length >= 11) d = '0' + d.slice(2);
+    if (d.length < 9 || d.length > 11 || d.charAt(0) !== '0') return '';
+    if (d.indexOf('02') === 0) {
+      if (d.length === 9) return d.replace(/^(02)(\d{3})(\d{4})$/, '$1-$2-$3');
+      if (d.length === 10) return d.replace(/^(02)(\d{4})(\d{4})$/, '$1-$2-$3');
+      return '';
+    }
+    if (d.length === 10) return d.replace(/^(\d{3})(\d{3})(\d{4})$/, '$1-$2-$3');
+    if (d.length === 11) return d.replace(/^(\d{3})(\d{4})(\d{4})$/, '$1-$2-$3');
+    return '';
+  }
+  function telHref(p) { return 'tel:' + String(p).replace(/[^0-9+]/g, ''); }
+
+  /* ---------- 1. 챕터명 ---------- */
+  $$('[data-chapter]').forEach(function (el) { el.textContent = C.chapter; });
+
+  /* ---------- 2. 히어로 일시·장소 ---------- */
+  function fillMeta(el, v) {
+    v = clean(v);
+    if (v) { el.textContent = v; } else { el.textContent = PENDING; el.className = 'pending'; }
+  }
+  fillMeta($('#h-date'), E.date);
+  fillMeta($('#h-place'), E.place);
+
+  /* ---------- 3. 프로그램 ---------- */
+  var prog = (E.program || []).filter(function (p) { return p && clean(p.title); });
+  if (prog.length) {
+    $('#program-empty').hidden = true;
+    var ol = $('#program-list');
+    ol.hidden = false;
+    prog.forEach(function (p) {
+      var li = document.createElement('li');
+      function add(cls, text) { var d = document.createElement('div'); d.className = cls; d.textContent = text; li.appendChild(d); }
+      if (clean(p.time)) add('t-time', clean(p.time));
+      add('t-title', clean(p.title));
+      if (clean(p.speaker)) add('t-speaker', clean(p.speaker));
+      ol.appendChild(li);
+    });
+  }
+
+  /* ---------- 4. 참가 안내 · 계좌 ---------- */
+  var fee = clean(E.fee);
+  var acctNo = clean(A.number);
+  function buildAcct(slot) {
+    var node = $('#tpl-acct').content.cloneNode(true);
+    var meta = [clean(A.bank), clean(A.holder) ? '예금주 ' + clean(A.holder) : ''].filter(Boolean).join(' · ');
+    var metaEl = $('.acct-meta', node);
+    if (meta) metaEl.textContent = meta; else metaEl.hidden = true;
+    $('.acct-no', node).textContent = acctNo;
+    $('.copy', node).setAttribute('data-copy', acctNo);
+    slot.appendChild(node);
+  }
+  if (!fee && !acctNo) {
+    /* 둘 다 미정: 안내 문장만 */
+  } else {
+    $('#info-empty').hidden = true;
+    $('#row-fee').hidden = false;
+    $('#row-acct').hidden = false;
+    var feeEl = $('#fee');
+    if (fee) { feeEl.textContent = fee; } else { feeEl.textContent = PENDING; feeEl.className = 'pending'; }
+    if (acctNo) {
+      buildAcct($('#acct-slot'));
+      $('#acct-note').hidden = false;
+    } else {
+      var s = $('#acct-slot'); s.textContent = PENDING; s.className = 'pending';
+    }
+  }
+
+  /* 계좌 복사 */
+  function fallbackCopy(text) {
+    var t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;left:-9999px;top:0;';
+    document.body.appendChild(t); t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t);
+    return ok;
+  }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('.copy');
+    if (!b) return;
+    var text = b.getAttribute('data-copy') || '';
+    var label = $('span', b);
+    function ok() { label.textContent = '복사됨'; b.classList.add('ok'); setTimeout(function () { label.textContent = '계좌 복사'; b.classList.remove('ok'); }, 1800); }
+    function fail() { label.textContent = '길게 눌러 복사'; setTimeout(function () { label.textContent = '계좌 복사'; }, 2400); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(ok, function () { fallbackCopy(text) ? ok() : fail(); });
+    } else { fallbackCopy(text) ? ok() : fail(); }
+  });
+
+  /* ---------- 5. 후속 안내 ---------- */
+  var fu = clean(E.followUp);
+  $('#after-date').textContent = fu ? '방문 날짜: ' + fu : '방문 날짜는 ' + PENDING + '.';
+
+  /* ---------- 6. 문의 ---------- */
+  var phone = clean(K.phone), place = clean(E.place), address = clean(E.address);
+  var callLabel = (clean(K.name) ? clean(K.name) + ' ' : '') + '전화하기';
+  if (!phone && !place && !address) { $('#contact-empty').hidden = false; }
+  if (phone) {
+    $('#call').href = telHref(phone);
+    $('#call-txt').textContent = callLabel;
+    $('#call-no').textContent = phone;
+    $('#call-wrap').hidden = false;
+  }
+  if (place || address) {
+    $('#addr-name').textContent = place;
+    if (!place) $('#addr-name').hidden = true;
+    $('#addr-text').textContent = address;
+    if (!address) $('#addr-text').hidden = true;
+    $('#map').href = 'https://map.naver.com/p/search/' + encodeURIComponent(address || place);
+    $('#addr-wrap').hidden = false;
+  }
+
+  /* ---------- 7. 하단 고정 버튼: 히어로 버튼이 보이거나, 신청 폼이 화면에 충분히 보이는 동안 숨김 ---------- */
+  var cta = $('#cta'), ctaOff = false, ticking = false;
+  var heroBtn = $('#hero-cta'), applySec = $('#apply');
+  function ctaUpdate() {
+    ticking = false;
+    var vh = window.innerHeight;
+    var h = heroBtn.getBoundingClientRect();
+    var heroSeen = h.bottom > 0 && h.top < vh;
+    var a = applySec.getBoundingClientRect();
+    var formSeen = (Math.min(a.bottom, vh - 90) - Math.max(a.top, 0)) >= 240;
+    cta.classList.toggle('show', !ctaOff && !heroSeen && !formSeen);
+  }
+  function ctaSchedule() { if (!ticking) { ticking = true; requestAnimationFrame(ctaUpdate); } }
+  window.addEventListener('scroll', ctaSchedule, { passive: true });
+  window.addEventListener('resize', ctaSchedule);
+  ctaUpdate();
+
+  /* ---------- 8. 신청 폼 ---------- */
+  var f = $('#f'), btn = $('#btn'), btnTxt = $('#btn-txt'), submitting = false;
+
+  $('#phone').addEventListener('blur', function () {
+    var n = normalizePhone(this.value);
+    if (n) this.value = n;
+  });
+
+  function setErr(group, msg) {
+    var g = $('#g-' + group), e = $('#e-' + group);
+    if (!g || !e) return;
+    e.textContent = msg; e.hidden = false; g.classList.add('invalid');
+  }
+  function clearErr(group) {
+    var g = $('#g-' + group), e = $('#e-' + group);
+    if (!g || !e) return;
+    e.hidden = true; e.textContent = ''; g.classList.remove('invalid');
+  }
+  ['name', 'phone', 'company', 'industry', 'inviter'].forEach(function (k) {
+    $('#' + k).addEventListener('input', function () { clearErr(k); this.removeAttribute('aria-invalid'); });
+  });
+  ['wanted1', 'wanted2', 'wanted3'].forEach(function (id) { $('#' + id).addEventListener('input', function () { clearErr('wanted'); $('#wanted1').removeAttribute('aria-invalid'); }); });
+  $('#agree').addEventListener('change', function () { clearErr('agree'); this.removeAttribute('aria-invalid'); });
+
+  function wantedList() {
+    return ['wanted1', 'wanted2', 'wanted3'].map(function (id) { return clean($('#' + id).value); }).filter(Boolean);
+  }
+  function goalsList() { return $$('input[name="goals"]:checked', f).map(function (i) { return i.value; }); }
+
+  function validate() {
+    var errs = [];
+    if (clean($('#name').value).length < 2) errs.push(['name', 'name', '이름을 적어 주세요.']);
+    if (!normalizePhone($('#phone').value)) errs.push(['phone', 'phone', '연락처를 확인해 주세요. (예: 010-1234-5678)']);
+    if (!clean($('#company').value)) errs.push(['company', 'company', '회사명을 적어 주세요.']);
+    if (!clean($('#industry').value)) errs.push(['industry', 'industry', '주력 사업·서비스를 적어 주세요.']);
+    if (!clean($('#inviter').value)) errs.push(['inviter', 'inviter', '초대해 주신 분 성함을 적어 주세요.']);
+    if (!wantedList().length) errs.push(['wanted', 'wanted1', '소개받고 싶은 업종을 1개 이상 적어 주세요.']);
+    if (!$('#agree').checked) errs.push(['agree', 'agree', '개인정보 수집·이용에 동의해 주세요.']);
+    return errs;
+  }
+
+  function lock(on) {
+    submitting = on;
+    btn.disabled = on;
+    btn.setAttribute('aria-busy', on ? 'true' : 'false');
+    btnTxt.textContent = on ? '보내는 중…' : '참가 신청하기';
+  }
+
+  function showFail() {
+    var hasPhone = !!phone;
+    $('#fail-msg').textContent = '신청이 저장되지 않았습니다. 잠시 후 다시 눌러 주세요.' + (hasPhone ? ' 계속 안 되면 아래 번호로 전화 주세요.' : '');
+    if (hasPhone) {
+      $('#fail-tel').href = telHref(phone);
+      $('#fail-tel-txt').textContent = callLabel;
+      $('#fail-no').textContent = phone;
+      $('#fail-call').hidden = false;
+    } else { $('#fail-call').hidden = true; }
+    $('#fail').hidden = false;
+    $('#fail').scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' });
+  }
+
+  function showDone(name) {
+    f.hidden = true;
+    $('#done-msg').textContent = name + ' 대표님, 감사합니다. 행사 전에 담당자가 참석 확인 연락을 드립니다.';
+    if (fee && acctNo) {
+      $('#done-pay-msg').textContent = '참가비 ' + fee + eulReul(fee) + ' 아래 계좌로 입금해 주세요. 입금자명은 신청하신 이름으로 해 주세요.';
+      buildAcct($('#done-acct-slot'));
+      $('#done-pay').hidden = false;
+    }
+    ctaOff = true; ctaUpdate();
+    var d = $('#done'); d.hidden = false;
+    d.focus({ preventScroll: true });
+    d.scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' });
+  }
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (submitting) return;
+    $('#fail').hidden = true;
+    ['name', 'phone', 'company', 'industry', 'inviter', 'wanted', 'agree'].forEach(clearErr);
+    var errs = validate();
+    if (errs.length) {
+      errs.forEach(function (e) { setErr(e[0], e[2]); var el = $('#' + e[1]); if (el) el.setAttribute('aria-invalid', 'true'); });
+      var first = $('#' + errs[0][1]);
+      first.focus({ preventScroll: true });
+      first.scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' });
+      return;
+    }
+
+    var name = clean($('#name').value);
+    var data = new URLSearchParams();
+    data.append('chapter', C.chapterKey);
+    data.append('name', name);
+    data.append('phone', normalizePhone($('#phone').value));
+    data.append('company', clean($('#company').value));
+    data.append('industry', clean($('#industry').value));
+    data.append('years', clean($('#years').value));
+    data.append('inviter', clean($('#inviter').value));
+    data.append('wanted', wantedList().join(', '));
+    data.append('goals', goalsList().join(', '));
+    data.append('goalLine', clean($('#goalLine').value));
+    data.append('breakfast', $('#breakfast').checked ? '희망' : '');
+    data.append('agree', '동의');
+    data.append('homepage', $('#homepage').value);
+
+    lock(true);
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, TIMEOUT_MS);
+    var saved = false;
+    fetch(C.scriptUrl, { method: 'POST', body: data, signal: ctrl ? ctrl.signal : undefined })
+      .then(function (res) { return res.text().then(function (t) { return { ok: res.ok, text: t }; }); })
+      .then(function (r) {
+        /* 시트 저장 응답("ok")을 확인한 경우에만 완료 화면 */
+        if (!r.ok || r.text.trim() !== 'ok') throw new Error('save-failed');
+        saved = true;
+      })
+      .catch(function () { saved = false; })
+      .then(function () {
+        clearTimeout(timer);
+        if (saved) { showDone(name); } else { lock(false); showFail(); }
+      });
+  });
+})();
+</script>
+</body>
+</html>
