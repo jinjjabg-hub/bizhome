@@ -25,21 +25,21 @@
   var LOG = script && script.getAttribute('data-log');
   var TARGET = (script && script.getAttribute('data-target')) || '#news-board';
   var BANNER_MAX = 3, NEW_DAYS = 7, AUTO_MS = 5000;
-  var LANGS = ['kr', 'en', 'jp', 'cn', 'hi', 'ru', 'th', 'vi'];
+  var LANGS = ['kr', 'en', 'jp', 'cn', 'hi', 'es', 'ru', 'th', 'vi'];
 
   var UI = {
-    head:   { kr: '새 소식', en: 'News', jp: 'お知らせ', cn: '最新动态', hi: 'नई खबरें' },
-    more:   { kr: '자세히 보기', en: 'Details', jp: '詳しく見る', cn: '查看详情', hi: 'विवरण देखें' },
-    next:   { kr: '다음 소식', en: 'Next', jp: '次へ', cn: '下一条', hi: 'अगला' },
-    all:    { kr: '전체 보기', en: 'See all', jp: 'すべて見る', cn: '查看全部', hi: 'सभी देखें' },
-    close:  { kr: '닫기', en: 'Close', jp: '閉じる', cn: '关闭', hi: 'बंद करें' },
-    play:   { kr: '영상 재생', en: 'Play video', jp: '動画を再生', cn: '播放视频', hi: 'वीडियो चलाएं' },
-    links:  { kr: '관련 링크', en: 'Links', jp: '関連リンク', cn: '相关链接', hi: 'लिंक' },
+    head:   { kr: '새 소식', en: 'News', jp: 'お知らせ', cn: '最新动态', hi: 'नई खबरें', es: 'Novedades' },
+    more:   { kr: '자세히 보기', en: 'Details', jp: '詳しく見る', cn: '查看详情', hi: 'विवरण देखें', es: 'Ver más' },
+    next:   { kr: '다음 소식', en: 'Next', jp: '次へ', cn: '下一条', hi: 'अगला', es: 'Siguiente' },
+    all:    { kr: '전체 보기', en: 'See all', jp: 'すべて見る', cn: '查看全部', hi: 'सभी देखें', es: 'Ver todo' },
+    close:  { kr: '닫기', en: 'Close', jp: '閉じる', cn: '关闭', hi: 'बंद करें', es: 'Cerrar' },
+    play:   { kr: '영상 재생', en: 'Play video', jp: '動画を再生', cn: '播放视频', hi: 'वीडियो चलाएं', es: 'Ver vídeo' },
+    links:  { kr: '관련 링크', en: 'Links', jp: '関連リンク', cn: '相关链接', hi: 'लिंक', es: 'Enlaces' },
     type: {
-      product: { kr: '상품', en: 'Product', jp: '商品', cn: '产品', hi: 'प्रोडक्ट' },
-      event:   { kr: '이벤트', en: 'Event', jp: 'イベント', cn: '活动', hi: 'इवेंट' },
-      'case':  { kr: '사례', en: 'Case', jp: '事例', cn: '案例', hi: 'केस' },
-      news:    { kr: '소식', en: 'News', jp: 'お知らせ', cn: '动态', hi: 'खबर' }
+      product: { kr: '상품', en: 'Product', jp: '商品', cn: '产品', hi: 'प्रोडक्ट', es: 'Producto' },
+      event:   { kr: '이벤트', en: 'Event', jp: 'イベント', cn: '活动', hi: 'इवेंट', es: 'Evento' },
+      'case':  { kr: '사례', en: 'Case', jp: '事例', cn: '案例', hi: 'केस', es: 'Caso' },
+      news:    { kr: '소식', en: 'News', jp: 'お知らせ', cn: '动态', hi: 'खबर', es: 'Noticia' }
     }
   };
 

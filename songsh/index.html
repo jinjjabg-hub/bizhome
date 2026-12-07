@@ -16,7 +16,6 @@
 <link rel="preload" as="image" href="hero.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'Paperlogy';src:url('Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-display:swap;}
 @font-face{font-family:'Paperlogy';src:url('Paperlogy-7Bold.woff2') format('woff2');font-weight:700 900;font-display:swap;}
@@ -36,7 +35,6 @@ body{font-family:'Paperlogy','Apple SD Gothic Neo','Noto Sans KR',sans-serif;col
 [data-lang]{display:none;}
 [data-lang].active{display:inline;}
 div[data-lang].active,p[data-lang].active{display:block;}
-[data-lang="hi"]{font-family:'Noto Sans Devanagari',sans-serif;}
 /* 한국어는 단어 중간에서 줄이 끊기지 않게 (중국어·일본어에는 적용 금지: 줄바꿈이 사라짐) */
 [data-lang="kr"]{word-break:keep-all;overflow-wrap:break-word;}
 
@@ -246,7 +244,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
     <button class="lang-btn" onclick="switchLang('en',this)">EN</button>
     <button class="lang-btn" onclick="switchLang('jp',this)">JP</button>
     <button class="lang-btn" onclick="switchLang('cn',this)">CN</button>
-    <button class="lang-btn" onclick="switchLang('hi',this)">HI</button>
+    <button class="lang-btn" onclick="switchLang('es',this)">ES</button>
   </div>
 
   <!-- HERO -->
@@ -260,14 +258,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
         <span data-lang="en">Song Seunghoon</span>
         <span data-lang="jp">ソン・スンフン</span>
         <span data-lang="cn">宋昇勳</span>
-        <span data-lang="hi">सोंग सुंगहुन</span>
+        <span data-lang="es">Song Seunghoon</span>
       </div>
       <div class="hero-role">
         <span data-lang="kr" class="active">비즈홈 · 앱 개발사 대표</span>
         <span data-lang="en">BizHome · App Developer CEO</span>
         <span data-lang="jp">BizHome・アプリ開発社 代表</span>
         <span data-lang="cn">BizHome · 应用开发商代表</span>
-        <span data-lang="hi">BizHome · ऐप डेवलपर संस्थापक</span>
+        <span data-lang="es">BizHome · CEO de desarrollo de apps</span>
       </div>
     </div>
   </div>
@@ -280,21 +278,21 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">One Size Never Fits All</span>
       <span data-lang="jp">One Size Never Fits All</span>
       <span data-lang="cn">One Size Never Fits All</span>
-        <span data-lang="hi">One Size Never Fits All</span>
+        <span data-lang="es">One Size Never Fits All</span>
     </div>
     <div class="slogan">
       <span data-lang="kr" class="active">"모든 사람에게<br><em>같은 답</em>은 통하지 않는다."</span>
       <span data-lang="en">"The same answer<br>never works for <em>everyone</em>."</span>
       <span data-lang="jp">"すべての人に<br><em>同じ答え</em>は通用しない。"</span>
       <span data-lang="cn">"同一个答案<br>不可能适用于<em>所有人</em>。"</span>
-        <span data-lang="hi">"हर किसी के लिए<br><em>एक जैसा जवाब</em> काम नहीं करता।"</span>
+        <span data-lang="es">"La misma respuesta<br>nunca sirve para <em>todos</em>."</span>
     </div>
     <p class="slogan-sub">
       <span data-lang="kr" class="active">비즈홈 <b>BizHome</b> · 카드북 <b>CardBook</b> · 번역 메신저 <b>MANDU</b>를 만듭니다.<br>지금 보고 계신 것이 비즈홈입니다.</span>
       <span data-lang="en">BizHome <b>BizHome</b> · Business Card Book <b>CardBook</b> · Translation Messenger <b>MANDU</b>.<br>You're looking at BizHome right now.</span>
       <span data-lang="jp">BizHome <b>BizHome</b>・名刺帳 <b>CardBook</b>・翻訳メッセンジャー <b>MANDU</b>を開発しています。<br>今ご覧になっているのがBizHomeです。</span>
       <span data-lang="cn">我们开发 BizHome <b>BizHome</b> · 名片集 <b>CardBook</b> · 翻译通讯 <b>MANDU</b>。<br>您现在看到的就是 BizHome。</span>
-        <span data-lang="hi">BizHome <b>BizHome</b> · नामपत्र संग्रह <b>CardBook</b> · अनुवाद दूत <b>MANDU</b> बनाते हैं।<br>आप अभी BizHome देख रहे हैं।</span>
+        <span data-lang="es">Creamos BizHome <b>BizHome</b> · el tarjetero <b>CardBook</b> · el mensajero con traducción <b>MANDU</b>.<br>Lo que está viendo ahora es un BizHome.</span>
     </p>
   </div>
 
@@ -309,26 +307,26 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">The One Who Makes<br>Transitions Happen</span>
       <span data-lang="jp">転換をつくる人、<br>Transition Maker</span>
       <span data-lang="cn">创造转变的人，<br>Transition Maker</span>
-        <span data-lang="hi">बदलाव लाने वाला व्यक्ति,<br>Transition Maker</span>
+        <span data-lang="es">Quien hace posible<br>la transición</span>
     </div>
     <p class="about-txt">
       <span data-lang="kr" class="active">비즈홈으로, 스쳐 가는 인연이 관리되는 자산으로, 언어의 장벽이 비즈니스 기회로. T.M은 아날로그에서 디지털로 넘어가는 그 '전환'을 설계합니다. BizHome(비즈홈) — AutoDiCA(디지털 명함) — CardBook(카드북) — MANDU(번역 메신저)로 이어지는 하나의 연결 생태계를 만듭니다.</span>
       <span data-lang="en">With BizHome, fleeting connections become managed assets, and language barriers become business opportunities. T.M designs that 'transition' from analog to digital. We create a connected ecosystem: BizHome—AutoDiCA (Digital Business Card)—CardBook (Business Card Book)—MANDU (Translation Messenger).</span>
       <span data-lang="jp">BizHomeで、一瞬の縁が管理できる資産に、言語の壁がビジネスチャンスに。T.Mはアナログからデジタルへの『転換』を設計します。BizHome(ビズホーム)ーAutoDiCA(デジタル名刺)ーCardBook(名刺帳)ーMANDU(翻訳メッセンジャー)へと続く、ひとつの連結エコシステムを構築します。</span>
       <span data-lang="cn">通过 BizHome，转瞬即逝的缘分变成可管理的资产，语言障碍转化为商机。T.M 设计从模拟向数字转变的那一刻。BizHome(비즈홈) — AutoDiCA(数字名片) — CardBook(名片集) — MANDU(翻译通讯)形成一个连接的生态系统。</span>
-        <span data-lang="hi">BizHome के साथ, क्षणिक संबंध प्रबंधित संपत्ति में बदल जाते हैं, भाषा की बाधा व्यावसायिक अवसर में। T.M एनालॉग से डिजिटल में वह 'रूपांतरण' डिजाइन करता है। BizHome(बिजहोम) — AutoDiCA(डिजिटल नामपत्र) — CardBook(नामपत्र संग्रह) — MANDU(अनुवाद दूत) से जुड़ा एक संपूर्ण कनेक्टेड इकोसिस्टम बनाता है।</span>
+        <span data-lang="es">Con BizHome, los encuentros pasajeros se convierten en activos gestionados y las barreras del idioma, en oportunidades de negocio. T.M diseña esa 'transición' de lo analógico a lo digital. Creamos un ecosistema conectado: BizHome — AutoDiCA (tarjeta digital) — CardBook (tarjetero) — MANDU (mensajero con traducción).</span>
     </p>
     <div class="kw-wrap">
       <span class="kw-tag hot"><span data-lang="kr" class="active">비즈홈 · Auto DiCA</span><span data-lang="en">BizHome, Auto DiCA</span><span data-lang="jp">BizHome、Auto DiCA</span><span data-lang="cn">BizHome，Auto DiCA</span>
-        <span data-lang="hi">BizHome , Auto DiCA</span></span>
+        <span data-lang="es">BizHome · Auto DiCA</span></span>
       <span class="kw-tag"><span data-lang="kr" class="active">카드북 CardBook</span><span data-lang="en">Card Wallet CardBook</span><span data-lang="jp">名刺帳 CardBook</span><span data-lang="cn">名片夹 CardBook</span>
-        <span data-lang="hi">कार्ड कलेक्शन CardBook</span></span>
+        <span data-lang="es">Tarjetero CardBook</span></span>
       <span class="kw-tag"><span data-lang="kr" class="active">번역 메신저 MANDU</span><span data-lang="en">Translation Messenger MANDU</span><span data-lang="jp">翻訳メッセンジャー MANDU</span><span data-lang="cn">翻译通讯 MANDU</span>
-        <span data-lang="hi">अनुवाद मैसेंजर MANDU</span></span>
+        <span data-lang="es">Mensajero con traducción MANDU</span></span>
       <span class="kw-tag"><span data-lang="kr" class="active">퍼스널 브랜딩</span><span data-lang="en">Personal Branding</span><span data-lang="jp">パーソナルブランディング</span><span data-lang="cn">个人品牌</span>
-        <span data-lang="hi">पर्सनल ब्रांडिंग</span></span>
+        <span data-lang="es">Marca personal</span></span>
       <span class="kw-tag"><span data-lang="kr" class="active">5개국어 지원</span><span data-lang="en">5 Languages</span><span data-lang="jp">5か国語対応</span><span data-lang="cn">支持5国语言</span>
-        <span data-lang="hi">5 भाषाओं में उपलब्ध</span></span>
+        <span data-lang="es">5 idiomas</span></span>
     </div>
   </div>
 
@@ -343,7 +341,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Why It Has to Be T.M</span>
       <span data-lang="jp">なぜT.Mなのか</span>
       <span data-lang="cn">为什么选择T.M</span>
-        <span data-lang="hi">T.M ही क्यों चुनें</span>
+        <span data-lang="es">Por qué T.M</span>
     </div>
 
     <div class="why-card">
@@ -353,14 +351,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
         <span data-lang="en">Identity Custom</span>
         <span data-lang="jp">アイデンティティ・カスタム</span>
         <span data-lang="cn">身份定制</span>
-        <span data-lang="hi">कस्टम पहचान</span>
+        <span data-lang="es">Identidad a medida</span>
       </div>
       <div class="why-d">
         <span data-lang="kr" class="active">흔한 템플릿에 끼워 맞추는 공장형 개발이 아닙니다. 클라이언트 고유의 철학과 가치관을 온전히 담아낸, 세상에 단 하나뿐인 디지털 브랜딩을 실현합니다.</span>
         <span data-lang="en">This is not factory-style development that forces you into common templates. I create one-of-a-kind digital branding that fully embodies each client's philosophy and values.</span>
         <span data-lang="jp">ありふれたテンプレートに押し込む工場型開発ではありません。クライアント固有の哲学と価値観を丸ごと込めた、世界に一つだけのデジタルブランディングを実現します。</span>
         <span data-lang="cn">这不是把客户塞进普通模板的工厂式开发。我们打造完整承载客户独有哲学与价值观的、世上独一无二的数字品牌。</span>
-        <span data-lang="hi">यह आम टेम्पलेट में फिट किया गया फैक्ट्री-स्टाइल काम नहीं है। हर क्लाइंट के अपने दर्शन और मूल्यों को पूरी तरह समेटकर, दुनिया में बस एक ऐसी डिजिटल ब्रांडिंग बनाई जाती है।</span>
+        <span data-lang="es">No es un desarrollo en serie que lo encaja en una plantilla común. Creo una marca digital única en el mundo que refleja por completo la filosofía y los valores de cada cliente.</span>
       </div>
     </div>
 
@@ -371,14 +369,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
         <span data-lang="en">Domain Crossover</span>
         <span data-lang="jp">ドメイン・クロスオーバー</span>
         <span data-lang="cn">跨领域融合</span>
-        <span data-lang="hi">क्षेत्रों का मेल</span>
+        <span data-lang="es">Cruce de sectores</span>
       </div>
       <div class="why-d">
         <span data-lang="kr" class="active">비즈니스 생태계를 입체적으로 이해하기에, 단순 코딩을 넘어 실제 '돈이 되는 기획'을 제안합니다.</span>
         <span data-lang="en">Understanding the business ecosystem holistically, we propose 'profitable planning' beyond simple coding.</span>
         <span data-lang="jp">ビジネスエコシステムを立体的に理解するからこそ、単なるコーディングを超えた実際に『利益を生む企画』を提案します。</span>
         <span data-lang="cn">深入理解商业生态，超越单纯编码，提出真正"能赚钱的规划"。</span>
-        <span data-lang="hi">व्यावसायिक इकोसिस्टम को समग्र रूप से समझते हैं, इसलिए सरल कोडिंग से परे वास्तविक 'लाभदायक योजना' प्रस्तावित करते हैं।</span>
+        <span data-lang="es">Como entendemos el ecosistema empresarial en su conjunto, proponemos una 'planificación rentable' que va más allá de la simple programación.</span>
       </div>
     </div>
 
@@ -389,14 +387,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
         <span data-lang="en">Minimal Start</span>
         <span data-lang="jp">ミニマル・スタート</span>
         <span data-lang="cn">轻量起步</span>
-        <span data-lang="hi">न्यूनतम लागत से शुरुआत</span>
+        <span data-lang="es">Inicio mínimo</span>
       </div>
       <div class="why-d">
         <span data-lang="kr" class="active">고비용 부담 때문에 시작조차 못 하는 일이 없도록 합니다. 아이디어의 본질만 정확히 추려내어, 가장 합리적인 비용으로 빠르게 시장에 진입할 수 있는 최적의 스케일업 라인을 설계합니다.</span>
         <span data-lang="en">No idea should die because of high costs. I distill your idea to its essence and design the optimal scale-up path to enter the market fast, at the most reasonable cost.</span>
         <span data-lang="jp">高コストの負担で始めることすらできない、ということがないように。アイデアの本質だけを正確に抽出し、最も合理的なコストで素早く市場参入できる最適なスケールアップラインを設計します。</span>
         <span data-lang="cn">不让任何想法因高成本而无法起步。精准提炼创意的本质，以最合理的成本设计快速进入市场的最优扩展路线。</span>
-        <span data-lang="hi">ज़्यादा लागत के डर से शुरुआत ही न कर पाना, ऐसा नहीं होने दिया जाता। विचार के मूल तत्व को सटीक रूप से पहचानकर, सबसे उचित लागत में तेज़ी से बाज़ार में उतरने का सबसे अच्छा रास्ता तैयार किया जाता है।</span>
+        <span data-lang="es">Ninguna idea debería quedarse sin empezar por miedo al coste. Extraigo la esencia de su idea y diseño el mejor camino de crecimiento para entrar rápido al mercado con el coste más razonable.</span>
       </div>
     </div>
   </div>
@@ -414,7 +412,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">What Makes the Difference</span>
       <span data-lang="jp">何が違うのか</span>
       <span data-lang="cn">有何不同</span>
-        <span data-lang="hi">क्या अलग है</span>
+        <span data-lang="es">Qué nos diferencia</span>
     </div>
 
     <div class="diff-item">
@@ -425,14 +423,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">Needs Decoding</span>
           <span data-lang="jp">ニーズ・デコーディング</span>
           <span data-lang="cn">需求解码</span>
-        <span data-lang="hi">ज़रूरत को समझना</span>
+        <span data-lang="es">Descifrar necesidades</span>
         </div>
         <div class="diff-d">
           <span data-lang="kr" class="active">기술만 아는 개발자가 아닌 기획자! 클라이언트의 언어를 이해하고 정형화된 질문을 넘어, 사업가가 가진 진짜 니즈와 가치관을 정확하게 해석하여 시스템으로 구현합니다.</span>
           <span data-lang="en">Not just a developer, but a strategist! We understand our clients' language, move beyond standard questions, and accurately interpret entrepreneurs' real needs and values to implement them as systems.</span>
           <span data-lang="jp">技術だけ知る開発者ではなく企画者!クライアントの言語を理解し、形式化された質問を超えて、起業家が持つ真のニーズと価値観を正確に解釈し、システムで実装します。</span>
           <span data-lang="cn">不仅是懂技术的开发者，更是规划师！理解客户的语言，超越标准化问题，精准解读企业家的真实需求和价值观，转化为系统实现。</span>
-        <span data-lang="hi">केवल तकनीक जानने वाला डेवलपर नहीं! योजनाकार! क्लाइंट की भाषा समझते हैं और मानकीकृत प्रश्नों से परे, व्यावसायी की वास्तविक आवश्यकता और मूल्यों को सटीक रूप से व्याख्या करके सिस्टम में लागू करते हैं।</span>
+        <span data-lang="es">¡No solo un desarrollador, sino un estratega! Entendemos el lenguaje del cliente, vamos más allá de las preguntas estándar e interpretamos con precisión las necesidades y valores reales del empresario para convertirlos en sistemas.</span>
         </div>
       </div>
     </div>
@@ -445,14 +443,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">Card Wallet Included</span>
           <span data-lang="jp">名刺帳まで提供</span>
           <span data-lang="cn">连名片夹一起提供</span>
-        <span data-lang="hi">कार्ड कलेक्शन भी साथ में</span>
+        <span data-lang="es">Tarjetero incluido</span>
         </div>
         <div class="diff-d">
           <span data-lang="kr" class="active">"비즈홈을 건네받으면 저장은 어떻게 하죠?" 받은 비즈홈이나 명함을 모으고 관리하는 카드북(CardBook)까지 함께 제공합니다. 명함은 주는 것에서 끝나지 않습니다.</span>
           <span data-lang="en">"How do I save the BizHome I received?" We provide CardBook, a business card holder that collects and manages received business cards. Business cards don't end at exchange.</span>
           <span data-lang="jp">「BizHomeをもらったら保存はどうするんですか?」受け取ったBizHomeや名刺をまとめて管理する名刺帳(CardBook)まで一緒に提供します。名刺は渡すことで終わりではありません。</span>
           <span data-lang="cn">"收到 BizHome 后怎么保存？"我们还提供名片集(CardBook)来收集和管理收到的 BizHome 和名片。名片的作用不止于递出。</span>
-        <span data-lang="hi">"BizHome मिलने पर सहेजना कैसे करें?" प्राप्त BizHome या नामपत्र एकत्र और प्रबंधित करने के लिए नामपत्र संग्रह(CardBook) भी प्रदान करते हैं। नामपत्र देने पर समाप्त नहीं होता।</span>
+        <span data-lang="es">"¿Cómo guardo el BizHome que me han enviado?" También ofrecemos CardBook, un tarjetero para reunir y gestionar los BizHome y tarjetas que recibe. La tarjeta no termina cuando se entrega.</span>
         </div>
       </div>
     </div>
@@ -465,14 +463,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">An Owner's Perspective</span>
           <span data-lang="jp">オーナーの視点</span>
           <span data-lang="cn">经营者视角</span>
-        <span data-lang="hi">मालिक जैसा नज़रिया</span>
+        <span data-lang="es">La mirada del dueño</span>
         </div>
         <div class="diff-d">
           <span data-lang="kr" class="active">단순히 외주 작업을 납품하고 끝내지 않습니다. '오너의 관점'에서 클라이언트의 사업을 내 사업처럼 함께 고민하는 페이스메이커가 되어 드립니다.</span>
           <span data-lang="en">I don't just deliver outsourced work and walk away. From an owner's perspective, I become your pacemaker — thinking about your business as if it were my own.</span>
           <span data-lang="jp">単に外注作業を納品して終わりにしません。「オーナーの視点」でクライアントの事業を自分の事業のように一緒に悩むペースメーカーになります。</span>
           <span data-lang="cn">不是交付外包工作就了事。以"经营者的视角"，像对待自己的事业一样与客户共同思考，成为您的领跑伙伴。</span>
-        <span data-lang="hi">सिर्फ़ बाहरी काम पूरा करके नहीं छोड़ा जाता। "मालिक जैसे नज़रिए" से क्लाइंट के बिज़नेस को अपने बिज़नेस की तरह सोचकर साथ चलने वाला साथी बना जाता है।</span>
+        <span data-lang="es">No me limito a entregar un encargo y desaparecer. Con 'la mirada del dueño', me convierto en su compañero de ruta y pienso en su negocio como si fuera el mío.</span>
         </div>
       </div>
     </div>
@@ -485,14 +483,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">4 Languages on One Card, Real-time Updates</span>
           <span data-lang="jp">1枚で4言語、編集はリアルタイム</span>
           <span data-lang="cn">一张卡片四种语言，实时修改</span>
-        <span data-lang="hi">एक कार्ड में 4 भाषाएं, रीयल-टाइम संपादन</span>
+        <span data-lang="es">4 idiomas en una tarjeta, cambios en tiempo real</span>
         </div>
         <div class="diff-d">
           <span data-lang="kr" class="active">한 장의 비즈홈에 4개국어를 담고, 내용이 바뀌어도 다시 인쇄해서 나눠줄 필요가 없습니다. 링크는 그대로, 내용만 갱신됩니다.</span>
           <span data-lang="en">Put 4 languages on a single business card. No need to reprint and redistribute when content changes. Links stay the same—only content updates.</span>
           <span data-lang="jp">1枚の名刺に4言語を収め、内容が変わっても再度印刷して配る必要がありません。リンクはそのまま、内容のみ更新されます。</span>
           <span data-lang="cn">一张名片包含四种语言，内容更改时无需重新打印分发。链接保持不变，仅更新内容。</span>
-        <span data-lang="hi">एक बिज़नेस कार्ड में 4 भाषाएं शामिल करें। सामग्री बदलने पर दोबारा प्रिंट करने की कोई जरूरत नहीं। लिंक समान रहता है, केवल सामग्री अपडेट होती है।</span>
+        <span data-lang="es">Ponga 4 idiomas en un solo BizHome. Si cambia el contenido, no hace falta volver a imprimir ni repartir. El enlace es el mismo; solo se actualiza el contenido.</span>
         </div>
       </div>
     </div>
@@ -508,7 +506,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Please Introduce Me To</span>
       <span data-lang="jp">こんな方をご紹介ください</span>
       <span data-lang="cn">请为我介绍这样的人</span>
-        <span data-lang="hi">ऐसे लोगों को ज़रूर मिलवाएँ</span>
+        <span data-lang="es">Preséntenme a estas personas</span>
     </div>
 
     <div class="ref-track-wrap">
@@ -520,16 +518,16 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
             <span data-lang="en">SME & Mid-Size Company CEOs</span>
             <span data-lang="jp">中小・中堅企業のCEO / 代表</span>
             <span data-lang="cn">中小·中坚企业CEO / 代表</span>
-        <span data-lang="hi">छोटी-मंझोली कंपनियों के CEO / निदेशक</span></span></div>
+        <span data-lang="es">CEO y directores de pymes y medianas empresas</span></span></div>
           <div class="ref-items">
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">회사의 첫인상을 중요하게 생각하는 대표님</span><span data-lang="en">CEOs who value their company's first impression</span><span data-lang="jp">会社の第一印象を大切にする代表</span><span data-lang="cn">重视公司第一印象的代表</span>
-        <span data-lang="hi">जो कंपनी की पहली छाप को अहमियत देते हैं</span></div>
+        <span data-lang="es">Directores que valoran la primera impresión de su empresa</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">박람회 · 투자(IR) · 정부사업 · 미팅이 많은 분</span><span data-lang="en">Frequent expos, IR, government projects, meetings</span><span data-lang="jp">展示会・投資（IR）・政府事業・ミーティングが多い方</span><span data-lang="cn">经常参加博览会·投资(IR)·政府项目·会议的人</span>
-        <span data-lang="hi">प्रदर्शनी · निवेश (IR) · सरकारी परियोजना · मीटिंग ज़्यादा करने वाले</span></div>
+        <span data-lang="es">Con muchas ferias, rondas de inversión (IR), proyectos públicos y reuniones</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">홈페이지는 있지만 대표 개인 브랜딩이 약한 회사</span><span data-lang="en">Has a website but weak personal branding for the CEO</span><span data-lang="jp">ホームページはあるが代表個人のブランディングが弱い会社</span><span data-lang="cn">有官网但代表个人品牌薄弱的公司</span>
-        <span data-lang="hi">जिनकी वेबसाइट तो है पर निजी ब्रांडिंग कमज़ोर है</span></div>
+        <span data-lang="es">Empresas con web pero con poca marca personal del director</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">비즈홈보다 '브랜드'를 보여주고 싶은 분</span><span data-lang="en">Wants to show a brand, not just a card</span><span data-lang="jp">名刺より「ブランド」を見せたい方</span><span data-lang="cn">想展示"品牌"而非名片的人</span>
-        <span data-lang="hi">जो कार्ड से ज़्यादा अपना "ब्रांड" दिखाना चाहते हैं</span></div>
+        <span data-lang="es">Quienes quieren mostrar una 'marca', no solo una tarjeta</span></div>
           </div>
         </div></div>
 
@@ -539,16 +537,16 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
             <span data-lang="en">Companies with Overseas Business</span>
             <span data-lang="jp">海外取引のある企業</span>
             <span data-lang="cn">有海外业务的企业</span>
-        <span data-lang="hi">विदेशी व्यापार वाली कंपनियाँ</span></span></div>
+        <span data-lang="es">Empresas con negocio internacional</span></span></div>
           <div class="ref-items">
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">무역 · 제조 · 수출 기업</span><span data-lang="en">Trading, manufacturing, export companies</span><span data-lang="jp">貿易・製造・輸出企業</span><span data-lang="cn">贸易·制造·出口企业</span>
-        <span data-lang="hi">व्यापार · उत्पादन · निर्यात कंपनियाँ</span></div>
+        <span data-lang="es">Empresas de comercio exterior, fabricación y exportación</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">해외 구매대행 · 해외 바이어 상담</span><span data-lang="en">Overseas purchasing agents, buyer consultations</span><span data-lang="jp">海外購入代行・海外バイヤー商談</span><span data-lang="cn">海外代购·海外买家洽谈</span>
-        <span data-lang="hi">विदेशी खरीद एजेंट · विदेशी खरीदारों से बातचीत</span></div>
+        <span data-lang="es">Compras en el extranjero y atención a compradores internacionales</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">외국인 고객을 대상으로 하는 사업</span><span data-lang="en">Businesses serving foreign customers</span><span data-lang="jp">外国人顧客を対象とする事業</span><span data-lang="cn">面向外国客户的业务</span>
-        <span data-lang="hi">विदेशी ग्राहकों को लक्षित व्यवसाय</span></div>
+        <span data-lang="es">Negocios que atienden a clientes extranjeros</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">4개국어 비즈홈 + 번역 메신저 MANDU가 무기가 됩니다</span><span data-lang="en">4-Language Business Card + Translation Messenger MANDU is your weapon</span><span data-lang="jp">4言語名刺＋翻訳メッセンジャー MANDUが武器になります</span><span data-lang="cn">四种语言名片 + 翻译信使 MANDU 成为您的利器</span>
-        <span data-lang="hi">4 भाषा कार्ड + अनुवाद मैसेंजर MANDU आपका हथियार है</span></div>
+        <span data-lang="es">Un BizHome en 4 idiomas + el mensajero con traducción MANDU son su arma</span></div>
           </div>
         </div></div>
 
@@ -558,16 +556,16 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
             <span data-lang="en">Professional Practice Owners</span>
             <span data-lang="jp">専門職の代表</span>
             <span data-lang="cn">专业人士代表</span>
-        <span data-lang="hi">पेशेवर सेवा प्रदाता</span></span></div>
+        <span data-lang="es">Profesionales liberales</span></span></div>
           <div class="ref-items">
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">변호사 · 세무사 · 회계사 · 법무사 · 노무사</span><span data-lang="en">Lawyers, tax accountants, CPAs, judicial scriveners, labor attorneys</span><span data-lang="jp">弁護士・税理士・会計士・司法書士・労務士</span><span data-lang="cn">律师·税务师·会计师·法务师·劳务师</span>
-        <span data-lang="hi">वकील · टैक्स सलाहकार · अकाउंटेंट · लीगल सलाहकार · लेबर सलाहकार</span></div>
+        <span data-lang="es">Abogados, asesores fiscales, contadores, procuradores, asesores laborales</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">병원장 · 건축사</span><span data-lang="en">Hospital directors, architects</span><span data-lang="jp">病院長・建築士</span><span data-lang="cn">医院院长·建筑师</span>
-        <span data-lang="hi">अस्पताल निदेशक · आर्किटेक्ट</span></div>
+        <span data-lang="es">Directores de clínicas, arquitectos</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">보험설계사 · 헬스 · 뷰티 · 네트워크 사업자</span><span data-lang="en">Insurance planners, health, beauty, network business owners</span><span data-lang="jp">保険設計士・ヘルス・ビューティー・ネットワーク事業者</span><span data-lang="cn">保险规划师·健康·美容·网络事业者</span>
-        <span data-lang="hi">इंश्योरेंस एजेंट · हेल्थ · ब्यूटी · नेटवर्क बिज़नेस</span></div>
+        <span data-lang="es">Asesores de seguros, salud, belleza y negocios en red</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">신뢰가 곧 매출인 분들에게 브랜딩은 필수입니다</span><span data-lang="en">When trust equals revenue, branding is essential</span><span data-lang="jp">信頼がそのまま売上になる方にブランディングは必須です</span><span data-lang="cn">对于信任即营收的人，品牌打造必不可少</span>
-        <span data-lang="hi">जहाँ भरोसा ही बिक्री है, वहाँ ब्रांडिंग ज़रूरी है</span></div>
+        <span data-lang="es">Cuando la confianza es la venta, la marca es imprescindible</span></div>
           </div>
         </div></div>
 
@@ -577,16 +575,16 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
             <span data-lang="en">Lecturers & Consultants</span>
             <span data-lang="jp">講師・コンサルタント</span>
             <span data-lang="cn">讲师·顾问</span>
-        <span data-lang="hi">वक्ता · कंसल्टेंट</span></span></div>
+        <span data-lang="es">Conferenciantes y consultores</span></span></div>
           <div class="ref-items">
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">퍼스널 브랜딩의 ROI가 가장 높은 직군</span><span data-lang="en">The profession with the highest personal-branding ROI</span><span data-lang="jp">パーソナルブランディングのROIが最も高い職種</span><span data-lang="cn">个人品牌投资回报率最高的职业</span>
-        <span data-lang="hi">पर्सनल ब्रांडिंग का सबसे ज़्यादा फ़ायदा पाने वाला पेशा</span></div>
+        <span data-lang="es">La profesión con mayor retorno (ROI) de marca personal</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">강의 영상 · 유튜브 · 블로그를 운영하는 분</span><span data-lang="en">Running lecture videos, YouTube, or blogs</span><span data-lang="jp">講義動画・YouTube・ブログを運営する方</span><span data-lang="cn">运营讲课视频·YouTube·博客的人</span>
-        <span data-lang="hi">जो लेक्चर वीडियो · यूट्यूब · ब्लॉग चलाते हैं</span></div>
+        <span data-lang="es">Quienes tienen vídeos de clases, YouTube o blog</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">책 · 후기 등 쌓아온 콘텐츠가 많은 분</span><span data-lang="en">With accumulated content — books, reviews, and more</span><span data-lang="jp">本・レビューなど積み上げたコンテンツが多い方</span><span data-lang="cn">拥有书籍·评价等大量积累内容的人</span>
-        <span data-lang="hi">जिनके पास किताबें · रिव्यू जैसा भरपूर कंटेंट है</span></div>
+        <span data-lang="es">Con mucho contenido acumulado: libros, reseñas y más</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">흩어진 콘텐츠를 비즈홈 한 장에 모아 드립니다</span><span data-lang="en">I gather scattered content into one single card</span><span data-lang="jp">散らばったコンテンツを名刺1枚にまとめます</span><span data-lang="cn">把分散的内容汇集到一张名片里</span>
-        <span data-lang="hi">बिखरे हुए कंटेंट को एक कार्ड में समेट दिया जाता है</span></div>
+        <span data-lang="es">Reúno todo su contenido disperso en un solo BizHome</span></div>
           </div>
         </div></div>
 
@@ -596,14 +594,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
             <span data-lang="en">Franchise & F&B Owners</span>
             <span data-lang="jp">フランチャイズ・外食業の代表</span>
             <span data-lang="cn">连锁·餐饮业代表</span>
-        <span data-lang="hi">फ़्रैंचाइज़ी · रेस्टोरेंट बिज़नेस के मालिक</span></span></div>
+        <span data-lang="es">Franquicias y restauración</span></span></div>
           <div class="ref-items">
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">메뉴 · 예약 · 길찾기를 한 번에 담고 싶은 매장</span><span data-lang="en">Stores wanting menu, reservations, directions in one place</span><span data-lang="jp">メニュー・予約・道案内を一度に収めたい店舗</span><span data-lang="cn">想把菜单·预约·导航整合在一起的店铺</span>
-        <span data-lang="hi">मेन्यू · बुकिंग · रास्ता एक साथ दिखाना चाहने वाली दुकान</span></div>
+        <span data-lang="es">Locales que quieren menú, reservas y cómo llegar en un solo lugar</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">리뷰 · SNS 채널을 키우고 싶은 대표님</span><span data-lang="en">Owners growing reviews and SNS channels</span><span data-lang="jp">レビュー・SNSチャンネルを育てたい代表</span><span data-lang="cn">想壮大评价·社交媒体渠道的代表</span>
-        <span data-lang="hi">रिव्यू · सोशल मीडिया चैनल बढ़ाना चाहने वाले मालिक</span></div>
+        <span data-lang="es">Dueños que quieren crecer en reseñas y redes sociales</span></div>
             <div class="ref-item"><svg class="ico ref-check" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="kr" class="active">10년 요식업 경영자였던 제가 그 마음을 가장 잘 압니다</span><span data-lang="en">As a 10-year F&B operator myself, I know exactly how you feel</span><span data-lang="jp">10年外食業を経営した私が、その気持ちを一番よく分かります</span><span data-lang="cn">经营餐饮业10年的我，最懂您的心情</span>
-        <span data-lang="hi">10 साल रेस्टोरेंट बिज़नेस चलाने वाला मैं, यह भावना सबसे अच्छे से समझता हूँ</span></div>
+        <span data-lang="es">Yo mismo dirigí un restaurante durante 10 años: entiendo mejor que nadie cómo se siente</span></div>
           </div>
         </div></div>
 
@@ -625,13 +623,13 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Your Photo,<br>Transformed Like This</span>
       <span data-lang="jp">あなたの写真が<br>こう変わります</span>
       <span data-lang="cn">您的照片<br>将这样蜕变</span>
-        <span data-lang="hi">आपकी तस्वीर<br>ऐसे बदल जाएगी</span>
+        <span data-lang="es">Su foto,<br>transformada así</span>
       <span class="thin">
         <span data-lang="kr" class="active">평범한 사진 한 장이면 충분합니다. AI로 재해석한 프로필과 브랜드 이미지를 만들어 드립니다.</span>
         <span data-lang="en">One ordinary photo is all it takes. I create AI-reinterpreted profiles and brand images for you.</span>
         <span data-lang="jp">普通の写真1枚で十分です。AIで再解釈したプロフィールとブランドイメージをお作りします。</span>
         <span data-lang="cn">一张普通照片就足够。为您打造AI重新演绎的形象照与品牌图片。</span>
-        <span data-lang="hi">बस एक साधारण तस्वीर काफ़ी है। AI से नया रूप दी गई प्रोफ़ाइल और ब्रांड इमेज बनाई जाती है।</span>
+        <span data-lang="es">Basta con una foto normal. Creo perfiles e imágenes de marca reinterpretados con IA.</span>
       </span>
     </div>
 
@@ -656,7 +654,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">All images above were created from a single real photo.</span>
       <span data-lang="jp">上の画像はすべて実際の写真1枚から作られました。</span>
       <span data-lang="cn">以上图片均由一张真实照片生成。</span>
-        <span data-lang="hi">ऊपर की सभी तस्वीरें एक असली फ़ोटो से ही बनाई गई हैं।</span>
+        <span data-lang="es">Todas las imágenes de arriba salieron de una sola foto real.</span>
     </p>
 
     <a href="https://jinjjabg-hub.github.io/T.M-LINK/" target="_blank" class="cta-order">
@@ -664,7 +662,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Order My Own Digital Card</span>
       <span data-lang="jp">自分だけのデジタル名刺を注文する</span>
       <span data-lang="cn">订购我的专属数字名片</span>
-        <span data-lang="hi">अपना डिजिटल कार्ड ऑर्डर करें</span>
+        <span data-lang="es">Pedir mi propio BizHome digital</span>
       <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
     </a>
   </div>
@@ -677,7 +675,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">The Path So Far</span>
       <span data-lang="jp">歩んできた道</span>
       <span data-lang="cn">走过的路</span>
-        <span data-lang="hi">चला हुआ रास्ता</span>
+        <span data-lang="es">Mi trayectoria</span>
     </div>
 
     <div class="career-item">
@@ -689,7 +687,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">Pioneer Chapter 5 Years — Chair 1 Year · Mentoring Coordinator · Visitor Host Leader · ST · Membership Committee · 121 Master. 3-Star Green Club<br>Giants Chapter — Ambassador 2 Years</span>
           <span data-lang="jp">パイオニア チャプター5年目 — 議長1年・メンタリングコーディネーター・ビジターホストリーダー・ST・メンバーシップ委員・121マスター。3スタージーンクラブ<br>ジャイアンツ チャプター — アンバサダー2年目</span>
           <span data-lang="cn">Pioneer 分会五年资深 — 主席一年·辅导协调员·访客接待领导·ST·会员委员·121大师。三星绿卡俱乐部<br>Giants 分会 — 大使二年</span>
-        <span data-lang="hi">Pioneer अध्याय 5वें वर्ष — अध्यक्ष 1 वर्ष · मेंटरिंग समन्वयक · विज़िटर होस्ट लीडर · ST · सदस्यता समिति · 121 मास्टर। 3 स्टार ग्रीन क्लब<br>Giants अध्याय — राजदूत 2वें वर्ष</span>
+        <span data-lang="es">Capítulo Pioneer, 5.º año — Presidente 1 año · Coordinador de mentoría · Líder de anfitriones de visitantes · ST · Comité de membresía · Maestro 121. Club Verde 3 estrellas<br>Capítulo Giants — Embajador, 2.º año</span>
         </div>
       </div>
     </div>
@@ -702,14 +700,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">Physical Therapist, 15 Years</span>
           <span data-lang="jp">理学療法士 15年</span>
           <span data-lang="cn">物理治疗师 15年</span>
-        <span data-lang="hi">फिज़ियोथेरेपिस्ट, 15 साल</span>
+        <span data-lang="es">Fisioterapeuta, 15 años</span>
         </div>
         <div class="career-d">
           <span data-lang="kr" class="active">15년의 메디컬 데이터 분석 경험 — 사람의 몸을 읽던 눈으로 비즈니스 데이터를 읽습니다.</span>
           <span data-lang="en">15 years of medical data analysis — reading business data with the same eyes that read the human body.</span>
           <span data-lang="jp">15年のメディカルデータ分析経験 — 人の体を読んでいた目でビジネスデータを読みます。</span>
           <span data-lang="cn">15年医疗数据分析经验 — 用解读人体的眼光解读商业数据。</span>
-        <span data-lang="hi">15 साल का मेडिकल डेटा विश्लेषण अनुभव — जिस नज़र से शरीर पढ़ा, उसी नज़र से बिज़नेस डेटा पढ़ता हूँ।</span>
+        <span data-lang="es">15 años analizando datos médicos: leo los datos de un negocio con los mismos ojos con que leía el cuerpo humano.</span>
         </div>
       </div>
     </div>
@@ -722,14 +720,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">F&B Management, 10 Years</span>
           <span data-lang="jp">F&B経営 10年</span>
           <span data-lang="cn">餐饮经营 10年</span>
-        <span data-lang="hi">F&B प्रबंधन, 10 साल</span>
+        <span data-lang="es">Gestión de restauración, 10 años</span>
         </div>
         <div class="career-d">
           <span data-lang="kr" class="active">10년의 실전 F&B 브랜드 경영 및 사운드 브랜딩 — 현장에서 검증된 경영 감각.</span>
           <span data-lang="en">10 years of hands-on F&B brand management and sound branding — business instincts proven in the field.</span>
           <span data-lang="jp">10年の実戦F&Bブランド経営およびサウンドブランディング — 現場で検証された経営感覚。</span>
           <span data-lang="cn">10年餐饮品牌实战经营及声音品牌塑造 — 经现场验证的经营直觉。</span>
-        <span data-lang="hi">10 साल का असली F&B ब्रांड मैनेजमेंट और साउंड ब्रांडिंग — मैदान में परखी गई मैनेजमेंट सूझबूझ।</span>
+        <span data-lang="es">10 años de gestión real de marcas de restauración y branding sonoro: intuición empresarial probada en el terreno.</span>
         </div>
       </div>
     </div>
@@ -742,14 +740,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
           <span data-lang="en">Network</span>
           <span data-lang="jp">ネットワーク</span>
           <span data-lang="cn">人脉网络</span>
-        <span data-lang="hi">नेटवर्क</span>
+        <span data-lang="es">Red</span>
         </div>
         <div class="career-d">
           <span data-lang="kr" class="active">부산 와인스쿨 52기</span>
           <span data-lang="en">Busan Wine School, 52nd Class</span>
           <span data-lang="jp">釜山ワインスクール 52期</span>
           <span data-lang="cn">釜山葡萄酒学校 第52期</span>
-        <span data-lang="hi">बुसान वाइन स्कूल, 52वाँ बैच</span>
+        <span data-lang="es">Escuela de Vino de Busan, promoción 52</span>
         </div>
       </div>
     </div>
@@ -763,14 +761,14 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">People I Can Refer You To</span>
       <span data-lang="jp">安心してご紹介できる方々</span>
       <span data-lang="cn">我可以放心推荐的人</span>
-      <span data-lang="hi">जिन्हें मैं भरोसे से रेफ़र करता हूँ</span>
+      <span data-lang="es">Personas que recomiendo con confianza</span>
     </div>
     <p class="mem-sub">
       <span data-lang="kr" class="active">BNI 파이오니어·자이언츠 챕터에서 함께하며 일하는 방식을 직접 확인한 분들입니다. 필요한 분야가 있으면 눌러서 연결하시거나, 저에게 말씀해 주시면 직접 소개해 드립니다.</span>
       <span data-lang="en">Members of BNI Pioneer & Giants chapters whose work I know firsthand. Tap a field to connect, or ask me and I'll introduce you personally.</span>
       <span data-lang="jp">BNIパイオニア・ジャイアンツチャプターで共に活動し、仕事ぶりを直接確かめた方々です。必要な分野をタップするか、私に声をかけていただければ直接ご紹介します。</span>
       <span data-lang="cn">这些是我在BNI先锋·巨人分会中共事、亲自了解其工作方式的成员。点击所需领域即可联系，或告诉我，由我亲自为您介绍。</span>
-      <span data-lang="hi">BNI पायनियर व जायंट्स चैप्टर के सदस्य, जिनका काम मैंने खुद देखा है। ज़रूरी क्षेत्र पर टैप करें या मुझसे कहें, मैं खुद परिचय कराऊँगा।</span>
+      <span data-lang="es">Miembros de los capítulos BNI Pioneer y Giants cuya forma de trabajar conozco de primera mano. Toque un sector para contactar, o dígamelo y se lo presento personalmente.</span>
     </p>
     <button type="button" class="mem-toggle" id="memToggle" aria-expanded="false" aria-controls="memBox"></button>
     <div class="mem-box" id="memBox" hidden></div>
@@ -793,7 +791,7 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Let's Stay Connected</span>
       <span data-lang="jp">つながっていましょう</span>
       <span data-lang="cn">保持联系</span>
-        <span data-lang="hi">जुड़े रहेंगे</span>
+        <span data-lang="es">Sigamos en contacto</span>
     </div>
     <div class="con-grid">
     <a href="tel:010-5334-2544" class="con-item" style="grid-column:1/-1;">
@@ -824,21 +822,21 @@ footer{background:var(--light);text-align:center;padding:28px 24px 40px;}
       <span data-lang="en">Share this Biz Home</span>
       <span data-lang="jp">ビズホームを共有</span>
       <span data-lang="cn">分享商务主页</span>
-        <span data-lang="hi">बिज़ होम शेयर करें</span>
+        <span data-lang="es">Compartir este BizHome</span>
     </button>
     <button class="btn btn-out" onclick="saveContact()"><svg class="ico" aria-hidden="true"><use href="#i-user-plus"/></svg>
       <span data-lang="kr" class="active">연락처 저장</span>
       <span data-lang="en">Save Contact</span>
       <span data-lang="jp">連絡先を保存</span>
       <span data-lang="cn">保存联系方式</span>
-        <span data-lang="hi">संपर्क सेव करें</span>
+        <span data-lang="es">Guardar contacto</span>
     </button>
     <button class="btn btn-out" onclick="saveToCardbook({name:'송승훈',company:'T.M (Transition Makers)',title:'대표·CEO',phone:'010-5334-2544',url:'https://bizhome.bizmy.net/songsh/'})"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>
       <span data-lang="kr" class="active">카드북에 저장</span>
       <span data-lang="en">Save to CardBook</span>
       <span data-lang="jp">カードブックに保存</span>
       <span data-lang="cn">保存到CardBook</span>
-        <span data-lang="hi">CardBook में सेव करें</span>
+        <span data-lang="es">Guardar en CardBook</span>
     </button>
   </div>
 
@@ -1101,62 +1099,62 @@ async function activateMandu() {
    home = 비즈홈/카드 주소, card = 이미지명함(누르면 팝업), tel = 팝업 전화번호. 링크가 없으면 업종만 보임.
    순서 = 화면 순서. 사람을 넣고 빼려면 이 목록만 고치면 됩니다. */
 var PARTNERS = [
-  { n:'이채홍', ch:'P', cat:'law', job:{kr:'법무사(형사사건 전문)', en:'Judicial scrivener (criminal cases)', jp:'司法書士（刑事事件専門）', cn:'法务师（专攻刑事案件）', hi:'न्यायिक लेखक (आपराधिक मामले)'}, home:'https://bnich.bizmy.net/이채홍/' },
-  { n:'김여련', ch:'P', cat:'law', job:{kr:'변호사', en:'Attorney', jp:'弁護士', cn:'律师', hi:'वकील'}, card:'https://bnich.bizmy.net/pioneer/cards/lawyer.jpg', tel:'010-4758-5457' },
-  { n:'정율채', ch:'G', cat:'law', job:{kr:'외국인 비자 행정사', en:'Immigration & visa agent', jp:'外国人ビザ行政書士', cn:'外国人签证行政师', hi:'विदेशी वीज़ा एजेंट'}, home:'https://jinjjabg-hub.github.io/bni-giants/정율채/' },
-  { n:'박지형', ch:'P', cat:'law', job:{kr:'세무', en:'Tax services', jp:'税務', cn:'税务', hi:'टैक्स सेवाएँ'}, card:'https://bnich.bizmy.net/pioneer/cards/tax.jpg', tel:'010-8759-9115' },
-  { n:'장재영', ch:'G', cat:'law', job:{kr:'세무사(세무기장)', en:'Tax accountant (bookkeeping)', jp:'税理士（記帳代行）', cn:'税务师（记账）', hi:'टैक्स अकाउंटेंट (बहीखाता)'} },
-  { n:'심학봉', ch:'P', cat:'law', job:{kr:'손해보험', en:'Property & casualty insurance', jp:'損害保険', cn:'财产保险', hi:'संपत्ति व दुर्घटना बीमा'}, card:'https://bnich.bizmy.net/pioneer/cards/pc-insurance.jpg', tel:'010-5535-4004' },
-  { n:'정상현', ch:'P', cat:'law', job:{kr:'해외보험금융', en:'Overseas insurance & finance', jp:'海外保険金融', cn:'海外保险金融', hi:'विदेशी बीमा व वित्त'}, home:'https://bnich.bizmy.net/정상현/' },
-  { n:'박미성', ch:'P', cat:'biz', job:{kr:'경영컨설팅', en:'Management consulting', jp:'経営コンサルティング', cn:'经营咨询', hi:'प्रबंधन परामर्श'}, home:'https://bnich.bizmy.net/박미성/' },
-  { n:'김지현', ch:'P', cat:'biz', job:{kr:'숙박업 컨설팅', en:'Lodging business consulting', jp:'宿泊業コンサルティング', cn:'住宿业咨询', hi:'होटल व्यवसाय परामर्श'}, home:'https://bnich.bizmy.net/김지현/' },
-  { n:'박진성', ch:'P', cat:'biz', job:{kr:'부동산 중개·컨설팅', en:'Real estate brokerage & consulting', jp:'不動産仲介・コンサルティング', cn:'房地产中介·咨询', hi:'रियल एस्टेट ब्रोकरेज व परामर्श'}, home:'https://bnich.bizmy.net/박진성/' },
-  { n:'김준래', ch:'G', cat:'space', job:{kr:'실내 인테리어', en:'Interior design & remodeling', jp:'室内インテリア', cn:'室内装修', hi:'इंटीरियर डिज़ाइन'}, home:'https://jinjjabg-hub.github.io/bni-giants/김준래/' },
-  { n:'최현민', ch:'G', cat:'space', job:{kr:'상업공간 설계·시공(병원·호텔·카페)', en:'Commercial interiors (clinics, hotels, cafés)', jp:'商業空間の設計・施工（病院・ホテル・カフェ）', cn:'商业空间设计施工（医院·酒店·咖啡厅）', hi:'व्यावसायिक इंटीरियर (क्लिनिक, होटल, कैफ़े)'}, home:'https://jinjjabg-hub.github.io/bni-giants/최현민/' },
-  { n:'정래권', ch:'G', cat:'space', job:{kr:'조명(설계·제조·시공·AS)', en:'Lighting (design, manufacturing, installation, A/S)', jp:'照明（設計・製造・施工・AS）', cn:'照明（设计·制造·施工·售后）', hi:'लाइटिंग (डिज़ाइन, निर्माण, इंस्टॉलेशन, सर्विस)'}, home:'https://gochfl.github.io/namecard/' },
-  { n:'권두현', ch:'P', cat:'space', job:{kr:'현관 중문', en:'Entrance interior doors', jp:'玄関中扉', cn:'玄关中门', hi:'प्रवेश द्वार के अंदरूनी दरवाज़े'}, card:'partners/kwon-doohyun.jpg', tel:'010-9344-7250' },
-  { n:'조은영', ch:'P', cat:'space', job:{kr:'냉동공조·실내공기정화 솔루션', en:'Refrigeration, HVAC & indoor air purification', jp:'冷凍空調・室内空気清浄ソリューション', cn:'冷冻空调·室内空气净化方案', hi:'रेफ्रिजरेशन, HVAC व इनडोर वायु शुद्धिकरण'}, home:'https://bnich.bizmy.net/조은영/' },
-  { n:'정명수', ch:'P', cat:'space', job:{kr:'에어컨 설치·관리', en:'A/C installation & maintenance', jp:'エアコン設置・管理', cn:'空调安装·维护', hi:'एसी इंस्टॉलेशन व रखरखाव'}, card:'https://bnich.bizmy.net/pioneer/cards/aircon.jpg', tel:'010-7287-8707' },
-  { n:'박선영', ch:'P', cat:'space', job:{kr:'안전용품(작업화·작업복·실리콘)', en:'Safety gear (work shoes, workwear, silicone)', jp:'安全用品（作業靴・作業服・シリコン）', cn:'安全用品（工作鞋·工作服·硅胶）', hi:'सुरक्षा उपकरण (वर्क शूज़, वर्कवियर, सिलिकॉन)'}, home:'https://bnich.bizmy.net/박선영/' },
-  { n:'김근우', ch:'P', cat:'media', job:{kr:'인쇄·디자인', en:'Printing & design', jp:'印刷・デザイン', cn:'印刷·设计', hi:'प्रिंटिंग व डिज़ाइन'}, home:'https://bnich.bizmy.net/김근우/' },
-  { n:'박영심', ch:'G', cat:'media', job:{kr:'서비스 디자인', en:'Service design', jp:'サービスデザイン', cn:'服务设计', hi:'सर्विस डिज़ाइन'}, home:'https://jinjjabg-hub.github.io/bni-giants/박영심/' },
-  { n:'박성준', ch:'G', cat:'media', job:{kr:'방송장비·전광판', en:'Broadcast equipment & LED displays', jp:'放送機材・電光掲示板', cn:'广播设备·电子屏', hi:'ब्रॉडकास्ट उपकरण व LED डिस्प्ले'}, home:'https://jinjjabg-hub.github.io/bni-giants/박성준/' },
-  { n:'김정훈', ch:'G', cat:'media', job:{kr:'상패·트로피 제작', en:'Plaques & trophies', jp:'記念盾・トロフィー製作', cn:'奖牌·奖杯制作', hi:'पट्टिका व ट्रॉफ़ी निर्माण'}, card:'partners/kim-junghoon.jpg', tel:'010-3122-3749' },
-  { n:'박진호', ch:'G', cat:'media', job:{kr:'기업 인터넷·보안', en:'Business internet & security', jp:'企業向けインターネット・セキュリティ', cn:'企业网络·安防', hi:'बिज़नेस इंटरनेट व सुरक्षा'}, home:'https://jinjjabg-hub.github.io/bni-giants/박진호/' },
-  { n:'김태원', ch:'G', cat:'media', job:{kr:'데이터 복구', en:'Data recovery', jp:'データ復旧', cn:'数据恢复', hi:'डेटा रिकवरी'}, card:'partners/kim-taewon.jpg', tel:'010-4909-5287' },
-  { n:'고영래', ch:'G', cat:'health', job:{kr:'피부과(스킨부스터)', en:'Dermatology (skin boosters)', jp:'皮膚科（スキンブースター）', cn:'皮肤科（水光注射）', hi:'त्वचा रोग क्लिनिक (स्किन बूस्टर)'}, home:'https://jinjjabg-hub.github.io/bni-giants/고영래/' },
-  { n:'우완용', ch:'G', cat:'health', job:{kr:'한의원(공진단·보약)', en:'Korean medicine clinic', jp:'韓方医院（漢方薬）', cn:'韩医院（补药）', hi:'कोरियाई पारंपरिक चिकित्सा'}, home:'https://jinjjabg-hub.github.io/bni-giants/우완용/' },
-  { n:'이화춘', ch:'P', cat:'health', job:{kr:'반영구 뷰티', en:'Semi-permanent makeup', jp:'アートメイク', cn:'半永久化妆', hi:'सेमी-परमानेंट मेकअप'}, home:'https://bnich.bizmy.net/이화춘/' },
-  { n:'윤민수', ch:'P', cat:'health', job:{kr:'태닝', en:'Tanning salon', jp:'日焼けサロン', cn:'美黑', hi:'टैनिंग सैलून'}, home:'https://bnich.bizmy.net/윤민수/' },
-  { n:'김경현', ch:'', cat:'health', job:{kr:'암웨이', en:'Amway', jp:'アムウェイ', cn:'安利', hi:'Amway'} },
-  { n:'임동기', ch:'', cat:'health', job:{kr:'안경(18년 경력 안경사)', en:'Eyewear (optician, 18 years)', jp:'メガネ（眼鏡士歴18年）', cn:'眼镜（18年经验验光师）', hi:'चश्मा (18 साल अनुभवी ऑप्टिशियन)'}, home:'https://jinjjabg-hub.github.io/NAMECARD/임동기/' },
-  { n:'강라감', ch:'G', cat:'life', job:{kr:'횟집(광안리, 단체 100명)', en:'Seafood restaurant (Gwangalli, groups up to 100)', jp:'刺身店（広安里・団体100名）', cn:'生鱼片餐厅（广安里，可容纳100人）', hi:'सीफ़ूड रेस्टोरेंट (ग्वांगअल्ली, 100 लोग तक)'}, home:'https://jinjjabg-hub.github.io/bni-giants/강라감/' },
-  { n:'문성우', ch:'P', cat:'life', job:{kr:'요식업(고기구이)', en:'Restaurant (grilled meat)', jp:'飲食業（焼肉）', cn:'餐饮（烤肉）', hi:'रेस्टोरेंट (ग्रिल्ड मीट)'}, card:'https://bnich.bizmy.net/pioneer/cards/bbq.jpg', tel:'010-6695-9659' },
-  { n:'임춘식', ch:'P', cat:'life', job:{kr:'꽃·화환 유통', en:'Flowers & wreath distribution', jp:'花・花輪の流通', cn:'鲜花·花环流通', hi:'फूल व पुष्पमाला वितरण'}, home:'https://bnich.bizmy.net/임춘식/' },
-  { n:'마루이', ch:'P', cat:'life', job:{kr:'맞춤 수제 양복', en:'Custom tailored suits', jp:'オーダーメイドスーツ', cn:'定制手工西装', hi:'कस्टम सिले सूट'}, card:'https://bnich.bizmy.net/pioneer/cards/suit.jpg', tel:'010-4097-4854' },
-  { n:'김경태', ch:'P', cat:'life', job:{kr:'상조서비스', en:'Funeral services', jp:'葬儀サービス', cn:'殡葬服务', hi:'अंतिम संस्कार सेवाएँ'}, home:'https://bnich.bizmy.net/김경태/' },
-  { n:'홍정택', ch:'P', cat:'life', job:{kr:'경호', en:'Bodyguard & security services', jp:'警護', cn:'安保护卫', hi:'बॉडीगार्ड व सुरक्षा सेवाएँ'}, card:'https://bnich.bizmy.net/pioneer/cards/security.jpg', tel:'010-5551-8096' },
+  { n:'이채홍', ch:'P', cat:'law', job:{kr:'법무사(형사사건 전문)', en:'Judicial scrivener (criminal cases)', jp:'司法書士（刑事事件専門）', cn:'法务师（专攻刑事案件）', es:'Procurador judicial (casos penales)'}, home:'https://bnich.bizmy.net/이채홍/' },
+  { n:'김여련', ch:'P', cat:'law', job:{kr:'변호사', en:'Attorney', jp:'弁護士', cn:'律师', es:'Abogada'}, card:'https://bnich.bizmy.net/pioneer/cards/lawyer.jpg', tel:'010-4758-5457' },
+  { n:'정율채', ch:'G', cat:'law', job:{kr:'외국인 비자 행정사', en:'Immigration & visa agent', jp:'外国人ビザ行政書士', cn:'外国人签证行政师', es:'Gestor de inmigración y visados'}, home:'https://jinjjabg-hub.github.io/bni-giants/정율채/' },
+  { n:'박지형', ch:'P', cat:'law', job:{kr:'세무', en:'Tax services', jp:'税務', cn:'税务', es:'Servicios fiscales'}, card:'https://bnich.bizmy.net/pioneer/cards/tax.jpg', tel:'010-8759-9115' },
+  { n:'장재영', ch:'G', cat:'law', job:{kr:'세무사(세무기장)', en:'Tax accountant (bookkeeping)', jp:'税理士（記帳代行）', cn:'税务师（记账）', es:'Asesor fiscal (contabilidad)'} },
+  { n:'심학봉', ch:'P', cat:'law', job:{kr:'손해보험', en:'Property & casualty insurance', jp:'損害保険', cn:'财产保险', es:'Seguros de daños y patrimoniales'}, card:'https://bnich.bizmy.net/pioneer/cards/pc-insurance.jpg', tel:'010-5535-4004' },
+  { n:'정상현', ch:'P', cat:'law', job:{kr:'해외보험금융', en:'Overseas insurance & finance', jp:'海外保険金融', cn:'海外保险金融', es:'Seguros y finanzas internacionales'}, home:'https://bnich.bizmy.net/정상현/' },
+  { n:'박미성', ch:'P', cat:'biz', job:{kr:'경영컨설팅', en:'Management consulting', jp:'経営コンサルティング', cn:'经营咨询', es:'Consultoría de gestión'}, home:'https://bnich.bizmy.net/박미성/' },
+  { n:'김지현', ch:'P', cat:'biz', job:{kr:'숙박업 컨설팅', en:'Lodging business consulting', jp:'宿泊業コンサルティング', cn:'住宿业咨询', es:'Consultoría de alojamiento'}, home:'https://bnich.bizmy.net/김지현/' },
+  { n:'박진성', ch:'P', cat:'biz', job:{kr:'부동산 중개·컨설팅', en:'Real estate brokerage & consulting', jp:'不動産仲介・コンサルティング', cn:'房地产中介·咨询', es:'Intermediación y consultoría inmobiliaria'}, home:'https://bnich.bizmy.net/박진성/' },
+  { n:'김준래', ch:'G', cat:'space', job:{kr:'실내 인테리어', en:'Interior design & remodeling', jp:'室内インテリア', cn:'室内装修', es:'Diseño de interiores y reformas'}, home:'https://jinjjabg-hub.github.io/bni-giants/김준래/' },
+  { n:'최현민', ch:'G', cat:'space', job:{kr:'상업공간 설계·시공(병원·호텔·카페)', en:'Commercial interiors (clinics, hotels, cafés)', jp:'商業空間の設計・施工（病院・ホテル・カフェ）', cn:'商业空间设计施工（医院·酒店·咖啡厅）', es:'Interiorismo comercial (clínicas, hoteles, cafeterías)'}, home:'https://jinjjabg-hub.github.io/bni-giants/최현민/' },
+  { n:'정래권', ch:'G', cat:'space', job:{kr:'조명(설계·제조·시공·AS)', en:'Lighting (design, manufacturing, installation, A/S)', jp:'照明（設計・製造・施工・AS）', cn:'照明（设计·制造·施工·售后）', es:'Iluminación (diseño, fabricación, instalación, posventa)'}, home:'https://gochfl.github.io/namecard/' },
+  { n:'권두현', ch:'P', cat:'space', job:{kr:'현관 중문', en:'Entrance interior doors', jp:'玄関中扉', cn:'玄关中门', es:'Puertas interiores de entrada'}, card:'partners/kwon-doohyun.jpg', tel:'010-9344-7250' },
+  { n:'조은영', ch:'P', cat:'space', job:{kr:'냉동공조·실내공기정화 솔루션', en:'Refrigeration, HVAC & indoor air purification', jp:'冷凍空調・室内空気清浄ソリューション', cn:'冷冻空调·室内空气净化方案', es:'Refrigeración, climatización y purificación del aire'}, home:'https://bnich.bizmy.net/조은영/' },
+  { n:'정명수', ch:'P', cat:'space', job:{kr:'에어컨 설치·관리', en:'A/C installation & maintenance', jp:'エアコン設置・管理', cn:'空调安装·维护', es:'Instalación y mantenimiento de aire acondicionado'}, card:'https://bnich.bizmy.net/pioneer/cards/aircon.jpg', tel:'010-7287-8707' },
+  { n:'박선영', ch:'P', cat:'space', job:{kr:'안전용품(작업화·작업복·실리콘)', en:'Safety gear (work shoes, workwear, silicone)', jp:'安全用品（作業靴・作業服・シリコン）', cn:'安全用品（工作鞋·工作服·硅胶）', es:'Equipos de seguridad (calzado, ropa de trabajo, silicona)'}, home:'https://bnich.bizmy.net/박선영/' },
+  { n:'김근우', ch:'P', cat:'media', job:{kr:'인쇄·디자인', en:'Printing & design', jp:'印刷・デザイン', cn:'印刷·设计', es:'Imprenta y diseño'}, home:'https://bnich.bizmy.net/김근우/' },
+  { n:'박영심', ch:'G', cat:'media', job:{kr:'서비스 디자인', en:'Service design', jp:'サービスデザイン', cn:'服务设计', es:'Diseño de servicios'}, home:'https://jinjjabg-hub.github.io/bni-giants/박영심/' },
+  { n:'박성준', ch:'G', cat:'media', job:{kr:'방송장비·전광판', en:'Broadcast equipment & LED displays', jp:'放送機材・電光掲示板', cn:'广播设备·电子屏', es:'Equipos de emisión y pantallas LED'}, home:'https://jinjjabg-hub.github.io/bni-giants/박성준/' },
+  { n:'김정훈', ch:'G', cat:'media', job:{kr:'상패·트로피 제작', en:'Plaques & trophies', jp:'記念盾・トロフィー製作', cn:'奖牌·奖杯制作', es:'Placas y trofeos'}, card:'partners/kim-junghoon.jpg', tel:'010-3122-3749' },
+  { n:'박진호', ch:'G', cat:'media', job:{kr:'기업 인터넷·보안', en:'Business internet & security', jp:'企業向けインターネット・セキュリティ', cn:'企业网络·安防', es:'Internet y seguridad para empresas'}, home:'https://jinjjabg-hub.github.io/bni-giants/박진호/' },
+  { n:'김태원', ch:'G', cat:'media', job:{kr:'데이터 복구', en:'Data recovery', jp:'データ復旧', cn:'数据恢复', es:'Recuperación de datos'}, card:'partners/kim-taewon.jpg', tel:'010-4909-5287' },
+  { n:'고영래', ch:'G', cat:'health', job:{kr:'피부과(스킨부스터)', en:'Dermatology (skin boosters)', jp:'皮膚科（スキンブースター）', cn:'皮肤科（水光注射）', es:'Dermatología (skin boosters)'}, home:'https://jinjjabg-hub.github.io/bni-giants/고영래/' },
+  { n:'우완용', ch:'G', cat:'health', job:{kr:'한의원(공진단·보약)', en:'Korean medicine clinic', jp:'韓方医院（漢方薬）', cn:'韩医院（补药）', es:'Clínica de medicina coreana'}, home:'https://jinjjabg-hub.github.io/bni-giants/우완용/' },
+  { n:'이화춘', ch:'P', cat:'health', job:{kr:'반영구 뷰티', en:'Semi-permanent makeup', jp:'アートメイク', cn:'半永久化妆', es:'Maquillaje semipermanente'}, home:'https://bnich.bizmy.net/이화춘/' },
+  { n:'윤민수', ch:'P', cat:'health', job:{kr:'태닝', en:'Tanning salon', jp:'日焼けサロン', cn:'美黑', es:'Centro de bronceado'}, home:'https://bnich.bizmy.net/윤민수/' },
+  { n:'김경현', ch:'', cat:'health', job:{kr:'암웨이', en:'Amway', jp:'アムウェイ', cn:'安利', es:'Amway'} },
+  { n:'임동기', ch:'', cat:'health', job:{kr:'안경(18년 경력 안경사)', en:'Eyewear (optician, 18 years)', jp:'メガネ（眼鏡士歴18年）', cn:'眼镜（18年经验验光师）', es:'Óptica (óptico, 18 años)'}, home:'https://jinjjabg-hub.github.io/NAMECARD/임동기/' },
+  { n:'강라감', ch:'G', cat:'life', job:{kr:'횟집(광안리, 단체 100명)', en:'Seafood restaurant (Gwangalli, groups up to 100)', jp:'刺身店（広安里・団体100名）', cn:'生鱼片餐厅（广安里，可容纳100人）', es:'Marisquería (Gwangalli, grupos de hasta 100)'}, home:'https://jinjjabg-hub.github.io/bni-giants/강라감/' },
+  { n:'문성우', ch:'P', cat:'life', job:{kr:'요식업(고기구이)', en:'Restaurant (grilled meat)', jp:'飲食業（焼肉）', cn:'餐饮（烤肉）', es:'Restaurante (carne a la parrilla)'}, card:'https://bnich.bizmy.net/pioneer/cards/bbq.jpg', tel:'010-6695-9659' },
+  { n:'임춘식', ch:'P', cat:'life', job:{kr:'꽃·화환 유통', en:'Flowers & wreath distribution', jp:'花・花輪の流通', cn:'鲜花·花环流通', es:'Flores y coronas'}, home:'https://bnich.bizmy.net/임춘식/' },
+  { n:'마루이', ch:'P', cat:'life', job:{kr:'맞춤 수제 양복', en:'Custom tailored suits', jp:'オーダーメイドスーツ', cn:'定制手工西装', es:'Trajes a medida'}, card:'https://bnich.bizmy.net/pioneer/cards/suit.jpg', tel:'010-4097-4854' },
+  { n:'김경태', ch:'P', cat:'life', job:{kr:'상조서비스', en:'Funeral services', jp:'葬儀サービス', cn:'殡葬服务', es:'Servicios funerarios'}, home:'https://bnich.bizmy.net/김경태/' },
+  { n:'홍정택', ch:'P', cat:'life', job:{kr:'경호', en:'Bodyguard & security services', jp:'警護', cn:'安保护卫', es:'Escoltas y seguridad'}, card:'https://bnich.bizmy.net/pioneer/cards/security.jpg', tel:'010-5551-8096' },
 ];
 var CATS = [
-  { id:'law',    t:{kr:'법률·세무·보험', en:'Legal, tax & insurance', jp:'法律・税務・保険', cn:'法律·税务·保险', hi:'कानून, टैक्स व बीमा'} },
-  { id:'biz',    t:{kr:'경영·숙박·부동산', en:'Business, lodging & real estate', jp:'経営・宿泊・不動産', cn:'经营·住宿·房地产', hi:'व्यवसाय, होटल व रियल एस्टेट'} },
-  { id:'space',  t:{kr:'인테리어·설비·조명', en:'Interiors, facilities & lighting', jp:'インテリア・設備・照明', cn:'装修·设备·照明', hi:'इंटीरियर, सुविधाएँ व लाइटिंग'} },
-  { id:'media',  t:{kr:'디자인·광고·IT', en:'Design, advertising & IT', jp:'デザイン・広告・IT', cn:'设计·广告·IT', hi:'डिज़ाइन, विज्ञापन व IT'} },
-  { id:'health', t:{kr:'의료·뷰티·건강', en:'Medical, beauty & health', jp:'医療・美容・健康', cn:'医疗·美容·健康', hi:'चिकित्सा, सौंदर्य व स्वास्थ्य'} },
-  { id:'life',   t:{kr:'음식·생활·행사', en:'Food, lifestyle & events', jp:'飲食・生活・イベント', cn:'餐饮·生活·活动', hi:'भोजन, जीवनशैली व आयोजन'} }
+  { id:'law',    t:{kr:'법률·세무·보험', en:'Legal, tax & insurance', jp:'法律・税務・保険', cn:'法律·税务·保险', es:'Legal, fiscal y seguros'} },
+  { id:'biz',    t:{kr:'경영·숙박·부동산', en:'Business, lodging & real estate', jp:'経営・宿泊・不動産', cn:'经营·住宿·房地产', es:'Empresa, alojamiento e inmobiliaria'} },
+  { id:'space',  t:{kr:'인테리어·설비·조명', en:'Interiors, facilities & lighting', jp:'インテリア・設備・照明', cn:'装修·设备·照明', es:'Interiores, instalaciones e iluminación'} },
+  { id:'media',  t:{kr:'디자인·광고·IT', en:'Design, advertising & IT', jp:'デザイン・広告・IT', cn:'设计·广告·IT', es:'Diseño, publicidad e IT'} },
+  { id:'health', t:{kr:'의료·뷰티·건강', en:'Medical, beauty & health', jp:'医療・美容・健康', cn:'医疗·美容·健康', es:'Medicina, belleza y salud'} },
+  { id:'life',   t:{kr:'음식·생활·행사', en:'Food, lifestyle & events', jp:'飲食・生活・イベント', cn:'餐饮·生活·活动', es:'Comida, vida y eventos'} }
 ];
 (function(){
-  var LANGS = ['kr','en','jp','cn','hi'];
+  var LANGS = ['kr','en','jp','cn','es'];
   var TX = {
-    open:  {kr:'업종 {n}개 보기 ▾', en:'See all {n} professions ▾', jp:'{n}業種を見る ▾', cn:'查看全部{n}个行业 ▾', hi:'सभी {n} पेशे देखें ▾'},
-    close: {kr:'접기 ▴', en:'Hide ▴', jp:'閉じる ▴', cn:'收起 ▴', hi:'छिपाएँ ▴'},
-    home:  {kr:'비즈홈 →', en:'Biz Home →', jp:'ビズホーム →', cn:'商务主页 →', hi:'बिज़होम →'},
-    card:  {kr:'이미지명함 →', en:'Image card →', jp:'画像名刺 →', cn:'图片名片 →', hi:'इमेज कार्ड →'},
-    ask:   {kr:'저에게 문의', en:'Ask me', jp:'私にご相談', cn:'请联系我', hi:'मुझसे पूछें'},
-    P:     {kr:'파이오니어', en:'Pioneer', jp:'パイオニア', cn:'先锋', hi:'पायनियर'},
-    G:     {kr:'자이언츠', en:'Giants', jp:'ジャイアンツ', cn:'巨人', hi:'जायंट्स'},
-    call:  {kr:'전화하기', en:'Call', jp:'電話する', cn:'拨打电话', hi:'कॉल करें'},
-    shut:  {kr:'닫기', en:'Close', jp:'閉じる', cn:'关闭', hi:'बंद करें'}
+    open:  {kr:'업종 {n}개 보기 ▾', en:'See all {n} professions ▾', jp:'{n}業種を見る ▾', cn:'查看全部{n}个行业 ▾', es:'Ver las {n} profesiones ▾'},
+    close: {kr:'접기 ▴', en:'Hide ▴', jp:'閉じる ▴', cn:'收起 ▴', es:'Ocultar ▴'},
+    home:  {kr:'비즈홈 →', en:'Biz Home →', jp:'ビズホーム →', cn:'商务主页 →', es:'BizHome →'},
+    card:  {kr:'이미지명함 →', en:'Image card →', jp:'画像名刺 →', cn:'图片名片 →', es:'Tarjeta en imagen →'},
+    ask:   {kr:'저에게 문의', en:'Ask me', jp:'私にご相談', cn:'请联系我', es:'Pregúnteme'},
+    P:     {kr:'파이오니어', en:'Pioneer', jp:'パイオニア', cn:'先锋', es:'Pioneer'},
+    G:     {kr:'자이언츠', en:'Giants', jp:'ジャイアンツ', cn:'巨人', es:'Giants'},
+    call:  {kr:'전화하기', en:'Call', jp:'電話する', cn:'拨打电话', es:'Llamar'},
+    shut:  {kr:'닫기', en:'Close', jp:'閉じる', cn:'关闭', es:'Cerrar'}
   };
   function lang(){ var b=document.querySelector('.lang-btn.on'); var l=b?b.textContent.trim().toLowerCase():'kr'; return LANGS.indexOf(l)>-1?l:'kr'; }
   function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
