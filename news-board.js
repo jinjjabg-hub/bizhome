@@ -23,6 +23,7 @@
   var script = document.currentScript;
   var SRC = (script && script.getAttribute('data-src')) || 'news.json';
   var LOG = script && script.getAttribute('data-log');
+  var LOG_SLUG = script && script.getAttribute('data-log-slug'); // 통계 이름표(선택). 없으면 페이지 제목을 쓴다
   var TARGET = (script && script.getAttribute('data-target')) || '#news-board';
   var BANNER_MAX = 3, NEW_DAYS = 7, AUTO_MS = 5000;
   var LANGS = ['kr', 'en', 'jp', 'cn', 'hi', 'es', 'ru', 'th', 'vi'];
@@ -76,7 +77,7 @@
   function log(ev, id) {
     if (!LOG) return;
     try {
-      fetch(LOG + '?slug=' + encodeURIComponent(document.title) + '&event=' + ev + '&item=' + encodeURIComponent(id), { mode: 'no-cors' });
+      fetch(LOG + '?slug=' + encodeURIComponent(LOG_SLUG || document.title) + '&event=' + ev + '&item=' + encodeURIComponent(id), { mode: 'no-cors' });
     } catch (e) {}
   }
   function isNew(it) {
