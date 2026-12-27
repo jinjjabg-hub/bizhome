@@ -7,12 +7,46 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>송승훈 | T.M (Transition Makers)</title>
+<title>송승훈 | 비즈홈·디지털 명함 제작 · T.M</title>
+<meta name="description" content="중소기업 대표·전문직·강사를 위한 4개국어 비즈홈을 만듭니다. 디지털 명함, 카드북, 번역 메신저 만두까지 T.M 송승훈 대표가 함께합니다.">
+<link rel="canonical" href="https://bizhome.bizmy.net/songsh/">
 <meta property="og:title" content="송승훈 | T.M (Transition Makers)">
 <meta property="og:description" content="디지털 비즈홈 DiCA · 카드북 CardBook · 번역 메신저 MANDU를 만듭니다. 지금 보고 계신 이 비즈홈이 제 제품입니다.">
 <meta property="og:image" content="https://bizhome.bizmy.net/songsh/og_v3.jpg">
 <meta property="og:url" content="https://bizhome.bizmy.net/songsh/">
 <meta property="og:type" content="website">
+<!-- 검색엔진용 정보(JSON-LD). 이름·직함·전화·회사를 바꾸면 여기도 함께 고친다 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://bizhome.bizmy.net/songsh/",
+  "url": "https://bizhome.bizmy.net/songsh/",
+  "name": "송승훈 | 비즈홈·디지털 명함 제작 · T.M",
+  "description": "중소기업 대표·전문직·강사를 위한 4개국어 비즈홈을 만듭니다. 디지털 명함, 카드북, 번역 메신저 만두까지 T.M 송승훈 대표가 함께합니다.",
+  "inLanguage": ["ko", "en", "ja", "zh", "es"],
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://bizhome.bizmy.net/songsh/#person",
+    "name": "송승훈",
+    "alternateName": ["Song Seunghoon", "ソン・スンフン", "宋昇勳"],
+    "jobTitle": "비즈홈 · 앱 개발사 대표",
+    "image": "https://bizhome.bizmy.net/songsh/profil.jpg",
+    "url": "https://bizhome.bizmy.net/songsh/",
+    "telephone": "+82-10-5334-2544",
+    "knowsAbout": ["비즈홈 제작", "디지털 명함", "번역 메신저", "퍼스널 브랜딩"],
+    "memberOf": { "@type": "Organization", "name": "BNI 파이오니어 챕터" },
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://bizhome.bizmy.net/songsh/#org",
+      "name": "T.M (Transition Makers)",
+      "alternateName": "T.M LINK",
+      "url": "https://tmlink.bizmy.net/",
+      "sameAs": ["https://www.instagram.com/t.m_link/"]
+    }
+  }
+}
+</script>
 <link rel="preload" as="image" href="hero.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -939,7 +973,7 @@ async function shareCard(){
       return;
     }catch(e){}
   }
-  if(navigator.share){ navigator.share({title:document.title, text:'송승훈 대표 | T.M (Transition Makers)', url:window.location.href}); }
+  if(navigator.share){ navigator.share({title:'송승훈 | T.M (Transition Makers)', text:'송승훈 대표 | T.M (Transition Makers)', url:window.location.href}); }
   else{ navigator.clipboard.writeText(window.location.href).then(()=>alert('링크가 복사되었습니다!')); }
 }
 
@@ -1064,7 +1098,8 @@ async function activateMandu() {
 <script>
 (function(){
   var LOG_URL = "https://script.google.com/macros/s/AKfycbz5VDYuWaAQiE9jxZ9r4dew_DgOyMuB_lj1P0K9YCtY1APweG-iKg7T5IZHqylLojbE/exec";
-  var SLUG = document.title;
+  /* 통계 이름표. 페이지 제목을 바꿔도 이 값은 그대로 둔다(바꾸면 조회·저장 수가 처음부터 다시 쌓인다) */
+  var SLUG = '송승훈 | T.M (Transition Makers)';
   function dicaLog(type){
     try { fetch(LOG_URL + "?slug=" + encodeURIComponent(SLUG) + "&event=" + type, {mode:"no-cors"}); } catch(e){}
   }
@@ -1204,7 +1239,7 @@ var CATS = [
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeCard(); });
 })();
 </script>
-<script src="../news-board.js" data-src="news.json" data-log="https://script.google.com/macros/s/AKfycbz5VDYuWaAQiE9jxZ9r4dew_DgOyMuB_lj1P0K9YCtY1APweG-iKg7T5IZHqylLojbE/exec" defer></script>
+<script src="../news-board.js" data-src="news.json" data-log-slug="송승훈 | T.M (Transition Makers)" data-log="https://script.google.com/macros/s/AKfycbz5VDYuWaAQiE9jxZ9r4dew_DgOyMuB_lj1P0K9YCtY1APweG-iKg7T5IZHqylLojbE/exec" defer></script>
 <script src="https://jinjjabg-hub.github.io/NAMECARD/dica-edit.js" data-repo="bizhome" data-slug="songsh" defer></script>
 </body>
 </html>
